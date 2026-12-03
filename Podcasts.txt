@@ -199,6 +199,12 @@ Logo URL: https://static.libsyn.com/p/assets/0/2/6/2/0262ad5cfd2b3da4/astronomy_
 SHOW: Short Wave
 ========================================================================
 ----------------------------------------
+Episode Title: Could we treat cancer with personalized vaccines?
+Published Date: Wed, 02 Dec 2026 08:00:00 +0000
+Description: It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are h...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857
+Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: Are mushroom supplements legit?
 Published Date: Tue, 01 Dec 2026 08:00:00 +0000
 Description: Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?Science reporter Ari Daniel takes us through th...
@@ -251,12 +257,6 @@ Episode Title: How bird poop and manta rays sustain a pristine coral reef
 Published Date: Tue, 17 Nov 2026 08:00:00 +0000
 Description: Coral reefs are at risk around the world. So how do they stay so healthy on the remote Pacific islands of Palmyra Atoll? The answer might be in bird poop, manta rays and tree saws. NPR’s Lauren Sommer recently visited the islands and takes Short Wave on a tour of its conservation secrets and lessons for the rest of the world.Interested in more s...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/d844d8cb-7b7c-41d8-aa78-4d05df7f85fa/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=d844d8cb-7b7c-41d8-aa78-4d05df7f85fa&feed=F0qJcgXZ&t=podcast&e=nx-s1-5988269&p=510351&d=834&size=13345085
-Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: Are your body clocks off? Meet ‘circadian depression’
-Published Date: Mon, 16 Nov 2026 08:00:00 +0000
-Description: What if depression is sometimes linked to your body’s internal sense of time? That’s what researchers from the University of Sydney’s Brain and Mind Centre wanted to know. In a new study, they surveyed patients with depression whose symptoms may reflect problems with their circadian rhythms – like their sleep schedule, how tired they feel in the...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/57726724-7480-485d-96ac-abe063f256ef/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=57726724-7480-485d-96ac-abe063f256ef&feed=F0qJcgXZ&t=podcast&e=nx-s1-6035777&p=510351&d=703&size=11258193
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -565,6 +565,12 @@ Logo URL: https://static.libsyn.com/p/assets/b/6/9/3/b69392cf5ebfef30/CS_DC_iTun
 SHOW: Planet Money
 ========================================================================
 ----------------------------------------
+Episode Title: Remembering Warren Buffett’s big bet
+Published Date: Wed, 02 Dec 2026 08:00:00 +0000
+Description: Warren Buffett has died. And at Planet Money, we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most b...
+Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079
+Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: The economics of podcasting and NPR+
 Published Date: Fri, 27 Nov 2026 22:00:00 +0000
 Description: NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also e...
@@ -617,12 +623,6 @@ Episode Title: Is this how the great international borrowing spree ends?
 Published Date: Sat, 31 Oct 2026 00:15:00 +0000
 Description: In recent months, there have been serious whispers about an outrageous possibility: that one day soon, France — the seventh largest economy in the world — might not be able to pay back its debts. Right now, protesters in France are complaining about crumbling schools, the lack of teachers, and the overall high cost of living. But the government ...
 Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/da5ac6fe-f193-4ead-991e-b95e74c47923/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=da5ac6fe-f193-4ead-991e-b95e74c47923&feed=hvWWWzRv&t=podcast&e=nx-s1-6023794&p=510289&d=1551&size=24826026
-Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: Politicians are afraid to fix taxes. So 100 citizens tried.
-Published Date: Wed, 28 Oct 2026 12:57:50 +0000
-Description: Connecticut’s property tax system has been broken for decades and the politicians have failed to fix the problem. So now, they’re trying something new: a citizens assembly. (Citizens assemblies are also old. They go back to Ancient Greece, when lawmakers were chosen not through elections, but through random lotteries.) Today on the show, Connect...
-Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/d374396d-101e-42df-92f1-be4f70cfe81a/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=d374396d-101e-42df-92f1-be4f70cfe81a&feed=hvWWWzRv&t=podcast&e=nx-s1-6019535&p=510289&d=1831&size=29312400
 Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -777,6 +777,14 @@ Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-ne
 SHOW: Lex Fridman Podcast
 ========================================================================
 ----------------------------------------
+Episode Title: #506 – Threat of Superintelligent AI and the Future of Human Civilization
+Published Date: Tue, 01 Dec 2026 22:43:29 +0000
+Description: Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.
+Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc
+See below for timestamps, transcript, and to ...
+Audio Stream URL: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3
+Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
+----------------------------------------
 Episode Title: #505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money
 Published Date: Thu, 19 Nov 2026 04:37:34 +0000
 Description: Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps keep at-risk youth out of prison.
@@ -855,14 +863,6 @@ Transcript:
 https://lexfridman.com/don-li...
 Audio Stream URL: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_don_lincoln.mp3
 Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
-----------------------------------------
-Episode Title: #496 – FFmpeg: The Incredible Technology Behind Video on the Internet
-Published Date: Wed, 06 May 2026 22:06:47 +0000
-Description: Jean-Baptiste Kempf is lead developer of VLC and president of VideoLAN. Kieran Kunhya is a longtime FFmpeg contributor, codec engineer, and the person behind the now-infamous FFmpeg account on X.
-Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep496-sc
-See below for timestamps, transcript, and to give feedback, ...
-Audio Stream URL: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_ffmpeg.mp3
-Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
 
 ========================================================================
 SHOW: The Tim Ferriss Show
@@ -932,6 +932,18 @@ Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerriss
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: Encore Episode: What Warren Buffett Understood About Capitalism
+Published Date: Wed, 2 Dec 2026 18:00:00 +0000
+Description: This episode originally aired in May 2025.A few days ago, Warren Buffett, the most successful investor in history, said he would retire as chief executive of Berkshire Hathaway, the conglomerate that he built into a trillion-dollar colossus.Andrew Ross Sorkin, who has covered Mr. Buffett for many years, discusses the career of the man who both p...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/4a5af118-bf0e-4501-8056-3c6e59b54929/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=4a5af118-bf0e-4501-8056-3c6e59b54929&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
+Episode Title: Life Inside Russia and Ukraine’s ‘Kill Zone’
+Published Date: Wed, 2 Dec 2026 10:45:00 +0000
+Description: As the war in Ukraine approaches its sixth year, the front line has stopped being a line at all. Instead, it has become a region dominated not by troops on the ground but by drones trained to shoot anything that moves.Constant Méheut, who reports on Ukraine for The New York Times, explains the so-called “kill zone” and how it has contributed to ...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/00d1c08c-c562-444a-bfa9-307fdbee6db6/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=00d1c08c-c562-444a-bfa9-307fdbee6db6&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: Abdul El-Sayed on Shaking Up Washington, and His Own Party
 Published Date: Tue, 1 Dec 2026 10:45:00 +0000
 Description: Abdul El-Sayed, Michigan’s newly elected senator, is already challenging the Democratic establishment — backing Chuck Schumer’s rival for Senate leader and arguing that the party’s problems go back decades, not just to President Trump. He’s also pitching universal health care as “TrumpCare,” betting that an unexpected alliance could turn a longs...
@@ -979,16 +991,4 @@ Episode Title: Too Big to Fire: Jensen Huang’s Return to Nvidia
 Published Date: Tue, 24 Nov 2026 10:45:00 +0000
 Description: Nvidia has reinstated Jensen Huang as chief executive after a pressure campaign led by President Trump that urged its board to bring him back.Tripp Mickle and Jonathan Swan, who have been covering the turmoil at the chip-making giant Nvidia for The New York Times, explain what Mr. Huang’s return reveals about power and impunity in the age of art...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/7dffca51-7bbc-4928-85e0-ea912edaa244/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=7dffca51-7bbc-4928-85e0-ea912edaa244&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: Measles Is Officially Back. What Now?
-Published Date: Mon, 23 Nov 2026 10:45:00 +0000
-Description: Last week, the United States lost its measles elimination status, which means measles is officially endemic. It was an extraordinary setback for American health and a marker of the deep distrust of vaccines across the country.Teddy Rosenbluth, a health reporter for The New York Times, explains how this happened and what it would take to beat the...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a8d1f8a0-bcc3-4a3c-b97f-3ed92b5bd827/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a8d1f8a0-bcc3-4a3c-b97f-3ed92b5bd827&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: A Thanksgiving Dinner for $100? Yes, It’s Possible (and Delicious).
-Published Date: Sun, 22 Nov 2026 11:00:00 +0000
-Description: Thanksgiving might be the most exciting, and stressful, day of the year for home chefs and pros alike. This year, Andy Baraghani, a contributor to NYT Cooking, was presented with an added challenge: Cook Thanksgiving dinner with a budget of just $100. His response? “Bring it.”Our host Rachel Abrams tags along to see how far Baraghani can stretch...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/57bc2ca1-3760-44d3-bd26-681571452202/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=57bc2ca1-3760-44d3-bd26-681571452202&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
