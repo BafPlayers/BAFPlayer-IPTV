@@ -272,6 +272,24 @@
   {
     "id": "npr-short-wave--science--ep-1",
     "show_name": "Short Wave",
+    "episode_title": "Superintelligence predictions + test-driving personal AI agents  | Machine Gods",
+    "pub_date": "Sat, 05 Dec 2026 08:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1d3dbf43-5d13-41a2-a27f-62471b119413/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1d3dbf43-5d13-41a2-a27f-62471b119413&feed=F0qJcgXZ&t=podcast&e=nx-s1-6060490&p=510351&d=2793&size=44703704",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+    "description": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they..."
+  },
+  {
+    "id": "npr-short-wave--science--ep-2",
+    "show_name": "Short Wave",
+    "episode_title": "The math and magic of a Rubik’s cube",
+    "pub_date": "Fri, 04 Dec 2026 08:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/f89e1450-1451-40e6-bdd4-2fc872abc7df/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=f89e1450-1451-40e6-bdd4-2fc872abc7df&feed=F0qJcgXZ&t=podcast&e=nx-s1-6062498&p=510351&d=814&size=13026160",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+    "description": "The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. Roman Chavez loved Rubik’s Cubes so much, he fo..."
+  },
+  {
+    "id": "npr-short-wave--science--ep-3",
+    "show_name": "Short Wave",
     "episode_title": "Could we treat cancer with personalized vaccines?",
     "pub_date": "Wed, 02 Dec 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857",
@@ -279,7 +297,7 @@
     "description": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are h..."
   },
   {
-    "id": "npr-short-wave--science--ep-2",
+    "id": "npr-short-wave--science--ep-4",
     "show_name": "Short Wave",
     "episode_title": "Are mushroom supplements legit?",
     "pub_date": "Tue, 01 Dec 2026 08:00:00 +0000",
@@ -288,7 +306,7 @@
     "description": "Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?Science reporter Ari Daniel takes us through th..."
   },
   {
-    "id": "npr-short-wave--science--ep-3",
+    "id": "npr-short-wave--science--ep-5",
     "show_name": "Short Wave",
     "episode_title": "Use your dreams to get unstuck | Your Turn",
     "pub_date": "Mon, 30 Nov 2026 08:00:00 +0000",
@@ -297,7 +315,7 @@
     "description": "Recently, we’ve been listening to NPR’s newest podcast, Your Turn. Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout.In this episode, the science that powers your dream..."
   },
   {
-    "id": "npr-short-wave--science--ep-4",
+    "id": "npr-short-wave--science--ep-6",
     "show_name": "Short Wave",
     "episode_title": "Feeling more anxious? Researchers may know what’s driving it",
     "pub_date": "Fri, 27 Nov 2026 08:00:00 +0000",
@@ -306,7 +324,7 @@
     "description": "Younger people are more anxious these days than previous generations, and scientists have speculated all kinds of reasons as to why. A new study pinpoints when anxiety started rising –  about 15 years ago. That aligns with when many people started amping up their smartphone use. But what about phones is making people more anxious? The answer may..."
   },
   {
-    "id": "npr-short-wave--science--ep-5",
+    "id": "npr-short-wave--science--ep-7",
     "show_name": "Short Wave",
     "episode_title": "Want a better winter workout? Train your muscle clocks",
     "pub_date": "Wed, 25 Nov 2026 08:00:00 +0000",
@@ -315,7 +333,7 @@
     "description": "TikTok has another trend: the winter arc. It’s a self-improvement challenge where people try to be their best self in the 3 months leading up to New Year – often, through exercise. We at Short Wave wanted to know if the science really holds up: Is ramping up your exercise routine when your circadian rhythm may be struggling with less light reall..."
   },
   {
-    "id": "npr-short-wave--science--ep-6",
+    "id": "npr-short-wave--science--ep-8",
     "show_name": "Short Wave",
     "episode_title": "Wild turkeys are in peril again — can researchers save them?",
     "pub_date": "Tue, 24 Nov 2026 08:00:00 +0000",
@@ -324,7 +342,7 @@
     "description": "As a teen, Mike Chamberlain spent all his free time hunting turkeys. Now, his job is researching everything about them – the birds’ behavior, their genetics and more. And for the past decade, he’s focused on their concerning decline in the American southeast. Today on the show, Emily chats with Mike about what could be driving the loss of turkey..."
   },
   {
-    "id": "npr-short-wave--science--ep-7",
+    "id": "npr-short-wave--science--ep-9",
     "show_name": "Short Wave",
     "episode_title": "Your favorite apple is a cloned ovary – and other apple facts",
     "pub_date": "Mon, 23 Nov 2026 08:00:00 +0000",
@@ -333,31 +351,13 @@
     "description": "What’s your favorite apple? Whether it’s classic Gala, tart Granny Smith, the crowd-pleasing Honeycrisp or the infamous Red Delicious – before your favorite apple made it to your local orchard or your neighborhood grocery store, it had to be invented – by a scientist. So in this Short Wave episode, we’re going straight to the source. Host Emily ..."
   },
   {
-    "id": "npr-short-wave--science--ep-8",
+    "id": "npr-short-wave--science--ep-10",
     "show_name": "Short Wave",
     "episode_title": "This gas station drug acts like opioids. It’s getting harder to buy",
     "pub_date": "Fri, 20 Nov 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/0ed0c538-f450-4a92-9098-3795550ed618/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=0ed0c538-f450-4a92-9098-3795550ed618&feed=F0qJcgXZ&t=podcast&e=nx-s1-6045648&p=510351&d=854&size=13669817",
     "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
     "description": "Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show’s perks include sponsor-free listening. Learn more at plus.npr.org.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy"
-  },
-  {
-    "id": "npr-short-wave--science--ep-9",
-    "show_name": "Short Wave",
-    "episode_title": "How a viral video gave a huge boost to new gene therapy",
-    "pub_date": "Wed, 18 Nov 2026 08:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8d27e9f5-844d-4899-89e9-99a92c6c96bd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8d27e9f5-844d-4899-89e9-99a92c6c96bd&feed=F0qJcgXZ&t=podcast&e=nx-s1-6034426&p=510351&d=893&size=14293830",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
-    "description": "Sanfilippo syndrome is a rare and degenerative disease that can be fatal by the time someone reaches their teens. So the O’Neill family knew they didn’t have much time after learning their 4-year old daughter, Eliza, had it. At the time no treatment existed, and the world of drug development had its eyes on more common illnesses. So the family t..."
-  },
-  {
-    "id": "npr-short-wave--science--ep-10",
-    "show_name": "Short Wave",
-    "episode_title": "How bird poop and manta rays sustain a pristine coral reef",
-    "pub_date": "Tue, 17 Nov 2026 08:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/d844d8cb-7b7c-41d8-aa78-4d05df7f85fa/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=d844d8cb-7b7c-41d8-aa78-4d05df7f85fa&feed=F0qJcgXZ&t=podcast&e=nx-s1-5988269&p=510351&d=834&size=13345085",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
-    "description": "Coral reefs are at risk around the world. So how do they stay so healthy on the remote Pacific islands of Palmyra Atoll? The answer might be in bird poop, manta rays and tree saws. NPR’s Lauren Sommer recently visited the islands and takes Short Wave on a tour of its conservation secrets and lessons for the rest of the world.Interested in more s..."
   },
   {
     "id": "the-history-of-rome-ep-1",
@@ -785,6 +785,15 @@
   {
     "id": "npr-planet-money-ep-1",
     "show_name": "Planet Money",
+    "episode_title": "How Warren Buffett actually got rich ",
+    "pub_date": "Fri, 04 Dec 2026 22:35:02 +0000",
+    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+    "description": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shap..."
+  },
+  {
+    "id": "npr-planet-money-ep-2",
+    "show_name": "Planet Money",
     "episode_title": "Remembering Warren Buffett’s big bet",
     "pub_date": "Wed, 02 Dec 2026 08:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
@@ -792,7 +801,7 @@
     "description": "Warren Buffett has died. And at Planet Money, we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most b..."
   },
   {
-    "id": "npr-planet-money-ep-2",
+    "id": "npr-planet-money-ep-3",
     "show_name": "Planet Money",
     "episode_title": "The economics of podcasting and NPR+",
     "pub_date": "Fri, 27 Nov 2026 22:00:00 +0000",
@@ -801,7 +810,7 @@
     "description": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also e..."
   },
   {
-    "id": "npr-planet-money-ep-3",
+    "id": "npr-planet-money-ep-4",
     "show_name": "Planet Money",
     "episode_title": "How to steal a truckload of bourbon and not get caught",
     "pub_date": "Wed, 25 Nov 2026 08:00:00 +0000",
@@ -810,7 +819,7 @@
     "description": "Half a million dollars worth of bourbon – gone. $102,000 worth of turkey. 3,000 pounds of seafood. $100 million worth of data center freight. The nerve center that enables trucks to move all our food and goods – is under attack. And we don’t just mean Bonnie and Clyde style. Today’s cargo thieves have gotten way more sophisticated. Today on the ..."
   },
   {
-    "id": "npr-planet-money-ep-4",
+    "id": "npr-planet-money-ep-5",
     "show_name": "Planet Money",
     "episode_title": "You Can Seize Everything (The U.S. is reviving pirate law)",
     "pub_date": "Fri, 20 Nov 2026 22:00:00 +0000",
@@ -819,7 +828,7 @@
     "description": "The U.S. is working on bringing back the ancient maritime practice of prize law — which allowed for privateers, or more recently, navies, to seize enemy-linked ships, and quickly sell them off. Why? Well, the U.S. has been seizing lots of big boats — oil tankers linked to Iran and Venezuela — in what the Pentagon calls an effort to disrupt ‘illi..."
   },
   {
-    "id": "npr-planet-money-ep-5",
+    "id": "npr-planet-money-ep-6",
     "show_name": "Planet Money",
     "episode_title": "Two ways big bets on data centers might affect you (Two Indicators)",
     "pub_date": "Wed, 18 Nov 2026 08:00:00 +0000",
@@ -828,7 +837,7 @@
     "description": "Your money might be fueling the AI boom … just as some AI data center bets are starting to look riskier. If you own stocks, that money is likely tied up in giant tech companies like Microsoft and Nvidia. And if your 401(k) has money invested in the US bond fund, you might be lending tech companies the money to build data centers. Today on the sh..."
   },
   {
-    "id": "npr-planet-money-ep-6",
+    "id": "npr-planet-money-ep-7",
     "show_name": "Planet Money",
     "episode_title": "Are wildfires making the future uninsurable?",
     "pub_date": "Fri, 13 Nov 2026 23:49:12 +0000",
@@ -837,7 +846,7 @@
     "description": "Over the past decade, increasingly catastrophic wildfires have wrought unprecedented destruction and upended the basic math of the insurance industry. In some of the riskiest parts of the country, homeowners have seen spiking premiums or lost their coverage altogether.Today on the show, we travel to the forested foothills of Northern California ..."
   },
   {
-    "id": "npr-planet-money-ep-7",
+    "id": "npr-planet-money-ep-8",
     "show_name": "Planet Money",
     "episode_title": "How bodegas led to the Yemeni coffeehouse explosion",
     "pub_date": "Wed, 11 Nov 2026 13:03:29 +0000",
@@ -846,7 +855,7 @@
     "description": "There is a long-standing tradition of different immigrant groups arriving in the U.S. and specializing in one particular type of business. Think, nail salons run by people from Vietnam or Gujarati Indians owning motels and hotels.Yemenis are another immigrant community that has largely clustered around one industry, in their case, bodegas and sm..."
   },
   {
-    "id": "npr-planet-money-ep-8",
+    "id": "npr-planet-money-ep-9",
     "show_name": "Planet Money",
     "episode_title": "Inside the insurance industry’s destruction lab",
     "pub_date": "Fri, 06 Nov 2026 22:30:00 +0000",
@@ -855,22 +864,13 @@
     "description": "When you think of someone burning down a house for insurance purposes, you don’t imagine it would ever be the insurance company itself lighting the match. But that’s essentially what’s happening inside a giant destruction laboratory, funded by the insurance industry, in the woods of South Carolina. Scientists and engineers there build household ..."
   },
   {
-    "id": "npr-planet-money-ep-9",
+    "id": "npr-planet-money-ep-10",
     "show_name": "Planet Money",
     "episode_title": "The history of light (classic)",
     "pub_date": "Wed, 04 Nov 2026 08:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/df5d68e4-3e3f-4c21-81f1-66dfd11e3193/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=df5d68e4-3e3f-4c21-81f1-66dfd11e3193&feed=hvWWWzRv&t=podcast&e=nx-s1-6027986&p=510289&d=1266&size=20264002",
     "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
     "description": "How do you measure human progress? Light is the answer.For thousands of years, getting light was a huge hassle. You had to make candles from scratch. This is not as romantic as it sounds. You had to get a cow, raise the cow, feed the cow, kill the cow, get the fat out of the cow, cook the fat, dip wicks into the fat. All that — for not very much..."
-  },
-  {
-    "id": "npr-planet-money-ep-10",
-    "show_name": "Planet Money",
-    "episode_title": "Is this how the great international borrowing spree ends?",
-    "pub_date": "Sat, 31 Oct 2026 00:15:00 +0000",
-    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/da5ac6fe-f193-4ead-991e-b95e74c47923/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=da5ac6fe-f193-4ead-991e-b95e74c47923&feed=hvWWWzRv&t=podcast&e=nx-s1-6023794&p=510289&d=1551&size=24826026",
-    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
-    "description": "In recent months, there have been serious whispers about an outrageous possibility: that one day soon, France — the seventh largest economy in the world — might not be able to pay back its debts. Right now, protesters in France are complaining about crumbling schools, the lack of teachers, and the overall high cost of living. But the government ..."
   },
   {
     "id": "how-i-built-this-with-guy-raz-ep-1",
@@ -965,6 +965,15 @@
   {
     "id": "ted-radio-hour-ep-1",
     "show_name": "TED Radio Hour",
+    "episode_title": "How to feel alive in an exhausting world",
+    "pub_date": "Fri, 04 Dec 2026 08:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/e8feb9d9-aadb-40b1-b227-b491ceb24bbd/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=e8feb9d9-aadb-40b1-b227-b491ceb24bbd&feed=gGUt_fS1&t=podcast&e=nx-s1-6062472&p=510298&d=2977&size=47646974",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
+    "description": "Why do some of us feel so tired, while others seem to have endless energy? This hour, host Manoush Zomorodi explores what science is revealing about stress, breathing, cellular energy and the body.Guests include mitochondrial psychobiologist Martin Picard and science journalist James Nestor.Original broadcast date: May 15, 2026Support public med..."
+  },
+  {
+    "id": "ted-radio-hour-ep-2",
+    "show_name": "TED Radio Hour",
     "episode_title": "What makes a relationship last?",
     "pub_date": "Fri, 27 Nov 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/ceb782f6-7ae8-4231-990c-99958b1a0992/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=ceb782f6-7ae8-4231-990c-99958b1a0992&feed=gGUt_fS1&t=podcast&e=nx-s1-6051606&p=510298&d=3031&size=48501700",
@@ -972,7 +981,7 @@
     "description": "What makes some relationships thrive while others fizzle? And how do we decide which relationships are worth prioritizing? This hour, TED speakers explain what's behind lasting connections.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Priva..."
   },
   {
-    "id": "ted-radio-hour-ep-2",
+    "id": "ted-radio-hour-ep-3",
     "show_name": "TED Radio Hour",
     "episode_title": "Uncovering the mysteries of the animal kingdom",
     "pub_date": "Fri, 20 Nov 2026 08:00:00 +0000",
@@ -981,7 +990,7 @@
     "description": "From the bugs in our backyards to prehistoric reptiles, animal biology and behavior are full of puzzles and conundrums. On this episode, we hear from experts solving the mysteries of the animal kingdom.Guests include paleontologist Dean Lomax, biochemical engineer Saad Bhamla, herpetologist Gowri Shankar and conservation biologist Patrícia Medic..."
   },
   {
-    "id": "ted-radio-hour-ep-3",
+    "id": "ted-radio-hour-ep-4",
     "show_name": "TED Radio Hour",
     "episode_title": "An epidemiologist's guide to good health advice",
     "pub_date": "Fri, 13 Nov 2026 08:00:00 +0000",
@@ -990,7 +999,7 @@
     "description": "Bad medical advice is everywhere, from TikTok to chatbots. Epidemiologist Jessica Malaty Rivera is fighting back. This hour, how she’s taking on the internet and helping us figure out who to trust.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.N..."
   },
   {
-    "id": "ted-radio-hour-ep-4",
+    "id": "ted-radio-hour-ep-5",
     "show_name": "TED Radio Hour",
     "episode_title": "Escaping the modern world and your noisy mind",
     "pub_date": "Fri, 06 Nov 2026 08:00:00 +0000",
@@ -999,7 +1008,7 @@
     "description": "How do you find the courage to leave the world you know and make your way to a completely different reality? This episode, TED speakers share ideas about escape and renewal.Guests include author Pico Iyer, NXIVM whistleblower Sarah Edmondson, captain and navigator Lehua Kamalu and TV producer and screenwriter Shonda Rhimes.Original broadcast dat..."
   },
   {
-    "id": "ted-radio-hour-ep-5",
+    "id": "ted-radio-hour-ep-6",
     "show_name": "TED Radio Hour",
     "episode_title": "Can curiosity save the wild?",
     "pub_date": "Fri, 30 Oct 2026 07:00:00 +0000",
@@ -1008,7 +1017,7 @@
     "description": "How do we inspire people to care about wild animals without disrupting their lives? This hour, two surprising approaches to getting to know wildlife — and rethinking what it means to protect it.Guests include conservationist Maya Higa and computational linguist Jeffery Reed.Support public media with NPR+ and enjoy perks for over 25 podcasts like..."
   },
   {
-    "id": "ted-radio-hour-ep-6",
+    "id": "ted-radio-hour-ep-7",
     "show_name": "TED Radio Hour",
     "episode_title": "How we experience time",
     "pub_date": "Fri, 23 Oct 2026 07:00:00 +0000",
@@ -1017,7 +1026,7 @@
     "description": "Why does one hour drag by, but a year can pass in a flash? And how does our relationship with time influence our behavior? This hour, TED speakers share ideas on making the most of the time we have. Guests include artist Katie Paterson, cognitive neuroscientist Irena Arslanova,  the late music director Robert Franz and the late psychologist Phil..."
   },
   {
-    "id": "ted-radio-hour-ep-7",
+    "id": "ted-radio-hour-ep-8",
     "show_name": "TED Radio Hour",
     "episode_title": "Have we forgotten how to play?",
     "pub_date": "Fri, 16 Oct 2026 07:00:00 +0000",
@@ -1026,7 +1035,7 @@
     "description": "Play is how we evolved to learn, solve problems, and navigate the world. So why do we treat it as optional? This hour, the science of play — and what happens when we don’t get enough of it.Guests include psychology researcher Peter Gray, sailor and social activist Tracy Edwards and photographer Stefen Chow.Support public media with NPR+ and enjo..."
   },
   {
-    "id": "ted-radio-hour-ep-8",
+    "id": "ted-radio-hour-ep-9",
     "show_name": "TED Radio Hour",
     "episode_title": "The shocking power of tiny things",
     "pub_date": "Fri, 09 Oct 2026 07:00:00 +0000",
@@ -1035,22 +1044,13 @@
     "description": "You don't need to be big and boisterous to pack a punch. This hour, TED speakers explore the surprising strength of all things minuscule and fleeting. Guests include microbiologist Anne Madden, cognitive scientist Lera Boroditsky, former educator YeYoon Kim and former industrial engineer and Zen Buddhist monk Bart Weetjens.Original broadcast dat..."
   },
   {
-    "id": "ted-radio-hour-ep-9",
+    "id": "ted-radio-hour-ep-10",
     "show_name": "TED Radio Hour",
     "episode_title": "The women missing from music\n",
     "pub_date": "Fri, 02 Oct 2026 07:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/f30bc8df-26a4-4775-8c70-dd64186a5be9/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=f30bc8df-26a4-4775-8c70-dd64186a5be9&feed=gGUt_fS1&t=podcast&e=nx-s1-5987850&p=510298&d=2992&size=47876432",
     "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
     "description": "Women have been writing music for centuries. Why do we know so few of them today? This hour, TED speakers explore the role of women in music history and how we can remember their contributions. Guests include opera singer and activist Gabriella Di Laccio and Nadya Tolokonnikova, a Russian artist and founder of Pussy Riot.Support public media wit..."
-  },
-  {
-    "id": "ted-radio-hour-ep-10",
-    "show_name": "TED Radio Hour",
-    "episode_title": "Life can be so awkward. Here's how to embrace the embarrassing",
-    "pub_date": "Fri, 25 Sep 2026 07:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/6f151f1f-1bd6-458b-9ba6-da5aec61f76e/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=6f151f1f-1bd6-458b-9ba6-da5aec61f76e&feed=gGUt_fS1&t=podcast&e=nx-s1-5980086&p=510298&d=2987&size=47796185",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
-    "description": "Forgetting a name, a poorly executed hug, the 7th grade — awkwardness is part of our lives whether we like it or not. But what if we put the embarrassment aside and embraced our awkward selves? Guests include social scientist Ty Tashiro, cartoonist Liana Finck, journalist Melissa Dahl and sex and relationship counselor Erin Chen.Original broadca..."
   },
   {
     "id": "lex-fridman-podcast-ep-1",
@@ -1235,6 +1235,24 @@
   {
     "id": "the-daily--nyt--ep-1",
     "show_name": "The Daily",
+    "episode_title": "Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way",
+    "pub_date": "Sat, 5 Dec 2026 11:00:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bc666646-f200-4063-8af1-03d086306453/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bc666646-f200-4063-8af1-03d086306453&feed=54nAGcIl",
+    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+    "description": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each ep..."
+  },
+  {
+    "id": "the-daily--nyt--ep-2",
+    "show_name": "The Daily",
+    "episode_title": "The Public Interrogation of Jensen Huang",
+    "pub_date": "Fri, 4 Dec 2026 10:48:51 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a943b539-08ea-4ebb-a59f-21c6e03a09a0/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a943b539-08ea-4ebb-a59f-21c6e03a09a0&feed=54nAGcIl",
+    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+    "description": "Senators questioned Jensen Huang aggressively on Thursday about his extramarital affairs and about potential national security threats related to his conduct.Tripp Mickle, who was in the hearing room, tells us what happened.Guest: Tripp Mickle, a Silicon Valley reporter for The New York Times.Background reading: Huang received a public scolding ..."
+  },
+  {
+    "id": "the-daily--nyt--ep-3",
+    "show_name": "The Daily",
     "episode_title": "The Woman at the Center of the Nvidia Spy Saga",
     "pub_date": "Thu, 3 Dec 2026 10:45:00 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/504cd8cb-f020-4a7d-8dc1-84e6c3140276/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=504cd8cb-f020-4a7d-8dc1-84e6c3140276&feed=54nAGcIl",
@@ -1242,7 +1260,7 @@
     "description": "Jensen Huang, the C.E.O. of Nvidia, will testify before Congress today. At the heart of the hearing will be the subject of Alice Huang, a woman he admitted to having an affair with. U.S. officials believe she was spying for China.Paul Mozur, who writes about global technology for The New York Times, explains what we know about Ms. Huang and what..."
   },
   {
-    "id": "the-daily--nyt--ep-2",
+    "id": "the-daily--nyt--ep-4",
     "show_name": "The Daily",
     "episode_title": "Encore Episode: What Warren Buffett Understood About Capitalism",
     "pub_date": "Wed, 2 Dec 2026 18:00:00 +0000",
@@ -1251,7 +1269,7 @@
     "description": "This episode originally aired in May 2025.A few days ago, Warren Buffett, the most successful investor in history, said he would retire as chief executive of Berkshire Hathaway, the conglomerate that he built into a trillion-dollar colossus.Andrew Ross Sorkin, who has covered Mr. Buffett for many years, discusses the career of the man who both p..."
   },
   {
-    "id": "the-daily--nyt--ep-3",
+    "id": "the-daily--nyt--ep-5",
     "show_name": "The Daily",
     "episode_title": "Life Inside Russia and Ukraine’s ‘Kill Zone’",
     "pub_date": "Wed, 2 Dec 2026 10:45:00 +0000",
@@ -1260,7 +1278,7 @@
     "description": "As the war in Ukraine approaches its sixth year, the front line has stopped being a line at all. Instead, it has become a region dominated not by troops on the ground but by drones trained to shoot anything that moves.Constant Méheut, who reports on Ukraine for The New York Times, explains the so-called “kill zone” and how it has contributed to ..."
   },
   {
-    "id": "the-daily--nyt--ep-4",
+    "id": "the-daily--nyt--ep-6",
     "show_name": "The Daily",
     "episode_title": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
     "pub_date": "Tue, 1 Dec 2026 10:45:00 +0000",
@@ -1269,7 +1287,7 @@
     "description": "Abdul El-Sayed, Michigan’s newly elected senator, is already challenging the Democratic establishment — backing Chuck Schumer’s rival for Senate leader and arguing that the party’s problems go back decades, not just to President Trump. He’s also pitching universal health care as “TrumpCare,” betting that an unexpected alliance could turn a longs..."
   },
   {
-    "id": "the-daily--nyt--ep-5",
+    "id": "the-daily--nyt--ep-7",
     "show_name": "The Daily",
     "episode_title": "Why A.I. Is Pitting Schools Against Google",
     "pub_date": "Mon, 30 Nov 2026 10:45:00 +0000",
@@ -1278,7 +1296,7 @@
     "description": "As the public grows increasingly concerned with artificial intelligence, a question has emerged in schools: Who has the power to decide what happens in the classroom, teachers or big tech?Natasha Singer, a correspondent for The New York Times who reports on technology and the tech industry’s influence in schools, explains how Google came to be s..."
   },
   {
-    "id": "the-daily--nyt--ep-6",
+    "id": "the-daily--nyt--ep-8",
     "show_name": "The Daily",
     "episode_title": "‘Modern Love’: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
     "pub_date": "Sun, 29 Nov 2026 11:00:00 +0000",
@@ -1287,7 +1305,7 @@
     "description": "Today, we’re bringing you an episode from our colleagues over at “Modern Love.”  As the author Isabel Allende tells the host of “Modern Love,” Anna Martin, she began writing daily letters to her mother when she was a teenager. Over the next several decades, they exchanged over 24,000 of them. Allende credits their letter writing with removing th..."
   },
   {
-    "id": "the-daily--nyt--ep-7",
+    "id": "the-daily--nyt--ep-9",
     "show_name": "The Daily",
     "episode_title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
     "pub_date": "Sat, 28 Nov 2026 11:00:00 +0000",
@@ -1296,30 +1314,12 @@
     "description": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each episode ..."
   },
   {
-    "id": "the-daily--nyt--ep-8",
+    "id": "the-daily--nyt--ep-10",
     "show_name": "The Daily",
     "episode_title": "From Wirecutter: Don’t let Inflated Prices Ruin your Black Friday",
     "pub_date": "Fri, 27 Nov 2026 11:00:00 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e83ca95b-d81a-4a61-b35f-e52772230e19/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e83ca95b-d81a-4a61-b35f-e52772230e19&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
     "description": "Black Friday and Cyber Week deals aren’t what they used to be. As inflation continues to drive up prices, today’s “sale” price often matches what an item cost at full price just a year or two ago.In this episode of The Wirecutter Show, Wirecutter’s deals editor Nathan Burrow shares strategies for clawing back savings on your holiday purchases. H..."
-  },
-  {
-    "id": "the-daily--nyt--ep-9",
-    "show_name": "The Daily",
-    "episode_title": "Don’t Let Go: My Balloon Training for the Macy’s Thanksgiving Day Parade",
-    "pub_date": "Thu, 26 Nov 2026 11:00:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/d1ca2c5e-2db2-4796-8882-717024f80dea/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=d1ca2c5e-2db2-4796-8882-717024f80dea&feed=54nAGcIl",
-    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "On Saturday morning, a few days later than normal because of atrocious weather in New York City, the 100th Macy’s Thanksgiving Day Parade will march its way down Central Park West and into the living rooms of tens of millions of Americans.Whether you watch it not, whether you love it or not, it’s there, as a kind of communal hearth around which ..."
-  },
-  {
-    "id": "the-daily--nyt--ep-10",
-    "show_name": "The Daily",
-    "episode_title": "Democrats’ New Climate Strategy? Deregulation.",
-    "pub_date": "Wed, 25 Nov 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/497fda5b-333b-4c8e-a485-7b86df61e52b/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=497fda5b-333b-4c8e-a485-7b86df61e52b&feed=54nAGcIl",
-    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "For decades, the Democratic Party has defined itself by defending landmark environmental laws. Now, a group of prominent Senate Democrats has helped pass sweeping legislation that scales back many of those regulations. The bill still faces hurdles in the House.Brad Plumer, who covers environmental policy for The New York Times, explains why thes..."
   }
 ]
