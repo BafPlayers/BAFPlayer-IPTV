@@ -73,65 +73,65 @@ Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b2
 SHOW: Science Vs
 ========================================================================
 ----------------------------------------
+Episode Title: Why Aliens (Probably) Exist, with Dr. Hakeem Oluseyi
+Published Date: Thu, 10 Dec 2026 10:00:00 -0000
+Description: Life on Earth is one of a kind! It took evolution billions of years to cook up all the creatures that we take for granted. But we humans aren’t just satisfied with knowing about life on our planet — we’re obsessed with finding out if there are any other critters crawling around the cosmos. Are we really alone in the universe? We ponder these big...
+Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT5742582517.mp3
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+----------------------------------------
 Episode Title: El Niño: Is It Really the Biggest, Baddest Ever??
 Published Date: Thu, 03 Dec 2026 10:00:00 -0000
 Description: El Niño is in full swing, and all the headlines are saying this is a scary one — a Godzilla El Niño, one for the record books. We’re hearing that this weather phenomenon will cause massive flooding, send deadly heat waves all around the world, and wreak havoc on the global food supply. So, what’s going on?? Is this El Niño really that bonkers? A...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT9157338574.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: How Hard Is It to Get Off Antidepressants?
 Published Date: Thu, 19 Nov 2026 10:00:00 -0000
 Description: How hard is it to get off antidepressants? Online, patients tell stories of going through hell when they stopped taking antidepressants: dizziness, brain zaps, panic attacks, anxiety and terror. And Health and Human Services Secretary Robert F. Kennedy Jr. has talked about this, saying members of his family have had a worse time getting off of S...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT3195881969.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Is the ‘War on Science’ Over?
 Published Date: Thu, 12 Nov 2026 17:07:00 -0000
 Description: A whole bunch of scientists and doctors won in the U.S. midterm elections, which has got some nerds really excited. They’re wondering: Could this turn things around for U.S. science, which has been hit by cuts and restrictions from the Trump administration?? We talk to journalist Max Kozlov from Nature to find out whether it’s time for a nerd pa...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT4521877056.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: How Music Can Be Medicine, with Dr. Dan Levitin
 Published Date: Thu, 05 Nov 2026 10:00:00 -0000
 Description: A lot of us reach for music when we’re struggling. Whether we’re going through a breakup or just a rough day, our favorite jams seem to have an almost magical ability to give us relief. But WHY?! What exactly is music doing in the brain that affects how we feel? And how powerful is it? Like, could music actually treat diseases? We dig into these...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT7785136744.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Sitting: As Bad As Smoking?!
 Published Date: Thu, 29 Oct 2026 09:00:00 -0000
 Description: Lots of us spend HOURS a day sitting on our bums. And we’re often told that this is terrible for us — even that it could be as bad for our health as smoking. But how bad is it really? And can exercise or standing desks help make up for all those hours on the couch?? We dig into what happens inside our bodies when we sit all day — with sedentary ...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT9254393831.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Testosterone: Do We All Need a Boost?
 Published Date: Thu, 22 Oct 2026 09:00:00 -0000
 Description: We’re hearing a ton about the marvels of testosterone from influencers, celebrities, and even government officials. They say we should be thinking about our T levels, topping them off with extra if they’re too low. And we’re told that the benefits of testosterone are HUGE: that we’ll be stronger, sexier, and more energized. So is that true?? And...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT6971811231.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Fiber Maxxing and Poo Maxxing, with Dr. Trisha Pasricha
 Published Date: Thu, 15 Oct 2026 09:00:00 -0000
 Description: Have you been puzzled by your poos or felt down about your dumps?? You’re not alone! So many of us are struggling with gut issues, which is why fiber is having a major moment. But even though we’re secretly guzzling psyllium husk, tons of us are too embarrassed to talk about our poo problems. No more! We’re putting an end to the silence on stool...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT4931999956.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Collagen Peptides: Should You Take Them?
 Published Date: Thu, 08 Oct 2026 09:00:00 -0000
 Description: Collagen peptides!! Can they make you look younger and be healthier? It feels like everyone wants to be bursting with collagen, and apparently the way to do it is by scooping up that white powder of collagen peptides and guzzling it down. Do that, and — according to the wellfluencers — not only will your skin be as bouncy as a baby's bottom, but...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT7411697549.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Why We Never Forget Our Teen Years, with Dr. Lisa Damour
 Published Date: Thu, 01 Oct 2026 09:00:00 -0000
 Description: Our brains go completely WILD when we go through our teenage years. It’s a time where it feels like every disagreement with our parents turns into World War III, and every idea that could get us killed sounds like the most fun we could ever have. In this episode, we get into the science of what the brain is doing during the teenage years with cl...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT3008509393.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
-----------------------------------------
-Episode Title: Stress: The Science of Chilling Out
-Published Date: Thu, 24 Sep 2026 09:00:00 -0000
-Description: Stress! We’re all feeling it. And besides just feeling crappy, we’re also told that stress can wreak havoc on our bodies. The internet has a million solutions: vagus nerve stimulators, deep breaths, or a hot sauna! If that doesn’t work, maybe a cold plunge? But what does the science say about all this — what works to lower our stress? And is it ...
-Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT3660059973.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
 SHOW: Astronomy Cast
@@ -393,6 +393,12 @@ Logo URL: https://static.libsyn.com/p/assets/1/d/9/4/1d946f34af4d1ee6/logo1.jpg
 SHOW: In Our Time
 ========================================================================
 ----------------------------------------
+Episode Title: Margaret Cavendish
+Published Date: Thu, 10 Dec 2026 09:45:00 +0000
+Description: Margaret Cavendish was a prominent seventeenth century thinker and author, as well as the first woman to attend a meeting of the Royal Society. Cavendish was born into the aristocracy before the Civil War, and spent many of her early years in exile in Paris. Whilst there she married William Cavendish, Duke of Newcastle, and through him she mixed...
+Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pmffqz.mp3
+Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
+----------------------------------------
 Episode Title: Archive: Karma
 Published Date: Mon, 07 Dec 2026 09:45:00 +0000
 Description: Karma, in Indian philosophical terms, is a universal process through which actions can determine future existence. It has ancient roots, but it is still a highly influential part of modern life and global religions.In this archive episode, first broadcast in 2024, Melvyn Bragg and guests discuss the doctrine of Karma as developed initially among...
@@ -445,12 +451,6 @@ Episode Title: Archive: Feathered Dinosaurs
 Published Date: Mon, 09 Nov 2026 09:45:00 +0000
 Description: All dinosaurs were originally thought to be related to lizards - the word 'dinosaur' was created by Richard Owen (1804-1892) from the Greek for 'terrible lizard' - but that now appears to be false. In this archive episode, first released in October 2017, Melvyn Bragg and guests discuss the development of theories about dinosaur feathers, followi...
 Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pfvb88.mp3
-Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
-----------------------------------------
-Episode Title: Megalosaurus
-Published Date: Thu, 05 Nov 2026 09:45:00 +0000
-Description: The first dinosaur to ever be scientifically named, almost 20 years before we even had the word ‘dinosaur’. In 1824, the geologist and priest William Buckland (1784-1856) stood before the Geological Society of London and announced something that would kickstart two centuries of dinosaur science. He’d been studying large, fossilised bones which d...
-Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pfgchz.mp3
 Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
 
 ========================================================================
@@ -632,18 +632,26 @@ SHOW: How I Built This with Guy Raz
 ========================================================================
 ----------------------------------------
 Episode Title: Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business
-Published Date: Mon, 07 Dec 2026 08:10:00 -0000
+Published Date: Thu, 10 Dec 2026 14:57:00 -0000
 Description: Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew.
 
 Then, one by one, those customers began moving their orders overseas. By 2003, the mill was insolvent and running three days a we...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+----------------------------------------
+Episode Title: Lady Gaga & Atom Factory: Troy Carter. How a Down-and-Out Manager Built a Global Superstar (2017) 
+Published Date: Thu, 10 Dec 2026 05:00:00 -0000
+Description: Troy Carter grew up dreaming of becoming a rapper, but discovered he was better at managing musicians. He helped take Lady Gaga from an unknown performer to a global star, helping shape both her music and her brand. Through his company Atom Factory, he then applied that same instinct for recognizing talent to investing in promising businesses.
+
+...
+Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5177502671.mp3
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Tate’s Bake Shop: Kathleen King. The Baker Who Made a $500 Million Comeback (2019)
 Published Date: Thu, 03 Dec 2026 05:00:00 -0000
 Description: Kathleen King began selling homemade cookies at her family’s Long Island farm stand when she was 11. She went on to open her own bakery and supply gourmet shops in Manhattan. After nearly twenty years, she brought in two partners, hoping to grow the business and reclaim some time for herself. Instead, the partnership ended in lawsuits, and Kathl...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8553671103.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: PopUp Bagels: Adam Goldberg. How a Pandemic Hobby Became a $100M Business
 Published Date: Mon, 30 Nov 2026 08:10:00 -0000
@@ -651,13 +659,13 @@ Description: Adam Goldberg had never worked in food when he started baking bagel
 
 But the business nearly disappeared when regulators gave Adam 30 day...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)
 Published Date: Thu, 26 Nov 2026 05:00:00 -0000
 Description: While running an internet search business in the late 1990s, Jimmy Wales began exploring an ambitious idea: an encyclopedia built for the web. His first attempt relied on experts and moved painfully slowly. But in 2001, he launched Wikipedia, inviting volunteers to write, edit, and fact-check articles on virtually any subject. What began as a ra...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Rothy's: Roth Martin. The Art Dealer Who Built a $1B Shoe Brand from Plastic Bottles
 Published Date: Mon, 23 Nov 2026 08:10:00 -0000
@@ -665,13 +673,13 @@ Description: Roth Martin was running a San Francisco design gallery when he and 
 
 Getting there took six years, $1 million of Roth's own mon...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9564565828.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Jensen Huang: The Personal Cost of Building NVIDIA (April 2026)
 Published Date: Thu, 19 Nov 2026 05:00:00 -0000
 Description: Given recent news about Jensen Huang, we're revisiting this unusually personal conversation with the Nvidia co-founder and former CEO. Recorded in April 2026, before the revelations that led to his resignation, the interview offers a fuller picture of Jensen: his family, the sacrifices he made during 33 years leading the company, his demanding l...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8419655880.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Exciting News: More How I Built This is on the Way!
 Published Date: Wed, 18 Nov 2026 08:10:00 -0000
@@ -682,7 +690,7 @@ Description: Guy shares what’s next for How I Built This, including a brand-ne
 
   Starting January: Three episodes a week: two new founder interviews (in audio and video) plus never-before-seen video ver...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5396536074.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Good Culture: How Jesse Merrill Made Cottage Cheese Cool
 Published Date: Mon, 16 Nov 2026 08:10:00 -0000
@@ -690,21 +698,13 @@ Description: Jesse Merrill wanted to make movies. Instead, he made cottage chees
 
 Jesse got his start fetching coffee on the set of Jackass and handing out product samples for extra cash. After helping build Moby’s tea brand and grow Honest Tea, he teamed up with cofounder Anders Eisner ...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7035807570.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Panera: Ron Shaich. The Big Bet That Changed Fast Food (2018)
 Published Date: Thu, 12 Nov 2026 05:00:00 -0000
 Description: In the early 1980s, Ron Shaich took over Au Bon Pain, a struggling group of Boston bakeries, and helped grow it into a national chain with 250 locations. But Ron saw an even bigger opportunity in a small bakery chain in St. Louis. So he made a remarkable gamble: he sold Au Bon Pain to focus entirely on what would become Panera Bread. That bet he...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7917788157.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
-----------------------------------------
-Episode Title: Dr. Squatch: Jack Haldrup. From a Closet Full of Soap to a $1.5 Billion Brand
-Published Date: Mon, 09 Nov 2026 08:10:00 -0000
-Description: Jack Haldrup didn’t set out to build a billion-dollar company. He just wanted a way out of consulting and a bar of soap he actually liked.
-
-After developing psoriasis, Jack started paying closer attention to the products he used on his skin. A chance purchase at a farmers market introduced him to handmade soap and sparked a business idea. With j...
-Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1750831437.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
 SHOW: TED Radio Hour
@@ -866,69 +866,75 @@ Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fri
 SHOW: The Tim Ferriss Show
 ========================================================================
 ----------------------------------------
-Episode Title: Bob Metcalfe — The Man (and Lessons) Behind Ethernet, Metcalfe's Law, and More
-Published Date: Tue, 13 Feb 2018 17:00:00 +0000
-Description: Bob Metcalfe (@BobMetcalfe) is an MIT-Harvard-trained engineer-entrepreneur who became an Internet pioneer in 1970, invented Ethernet in 1973, and founded 3Com Corporation in 1979. About 1.2B Ethernet ports were shipped last year — 400M wired and 800M wireless (Wi-Fi). 3Com went public in 1984, peaked at $5.7B in annual sales in 1999, and after ...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_-_Bob_Metcalfe.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap
+Published Date: Thu, 03 Dec 2026 19:00:00 -0000
+Description: Jason Fried (@jasonfried) is the co-founder and CEO of 37signals, the Chicago-based software company behind Basecamp, HEY, and Fizzy. He co-founded the company in 1999 and, with David Heinemeier Hansson, has built it into one of the most influential (and deliberately small) software businesses in the world. He is the co-author of the bestselling...
+Audio Stream URL: https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: How to Build Popular Podcasts and Blogs
-Published Date: Sat, 10 Feb 2018 17:00:00 +0000
-Description: Many of you have asked me about strategies for building a popular blog and podcast. I've covered some aspects of growing a podcast in a previous post, and then Mari Takahashi (@atomicmari) — a successful ballerina, gamer, and content creator — sent me some very good questions that I haven't discussed before. This episode goes into detail about h...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_How_to_Build_a_Successful_Podcast.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut
+Published Date: Wed, 25 Nov 2026 23:30:00 -0000
+Description: Henry Shukman (@henryshukman) is an authorized Zen master in the Sanbo Zen lineage and an award-winning poet and novelist, the author of One Blade of Grass and Original Love. He is the co-founder and lead teacher of The Way, a meditation app that takes you down a single guided path, step by step, and you can try it free for 30 days at TheWayApp....
+Audio Stream URL: https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: Best Investments, Bad Advice to Avoid, and Other Life Lessons
-Published Date: Fri, 26 Jan 2018 20:28:05 +0000
-Description: This episode sets a new record with five guests -- each considered among the best in their field. It features Adam Robinson (@IAmAdamRobinson), Debbie Millman (@debbiemillman), Neil Strauss (@neilstrauss), Scott Belsky (@scottbelsky), and Veronica Belmont (@Veronica). This roundtable conversation discusses best investments, favorite failures, an...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_Investments_Failure_and_Bad_Advice.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading
+Published Date: Fri, 20 Nov 2026 17:00:00 -0000
+Description: This one is a little different. For a change, I’m the one in the hot seat. I was interviewed on stage by Zuhairah Washington, a senior vice president at Zillow. There were a lot of questions around AI, and how to be robust or anti-fragile in a fast-changing world. This was from a live event in Las Vegas with more than 3,000 real estate professio...
+Audio Stream URL: https://rss.art19.com/episodes/3cdeb162-b02e-40c3-b316-2889180d8294.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: Catherine Hoke — The Master of Second Chances
-Published Date: Mon, 22 Jan 2018 17:57:57 +0000
-Description: Catherine Hoke (@catherine_hoke) is the founder of Defy Ventures, a non-profit organization that "transforms the hustle" of currently and formerly incarcerated people. Defy's vision is to end mass incarceration by using entrepreneurship as a tool to transform legacies and human potential. Cat was named a #MakeTechHuman Agent of Change by WIRED a...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_Catherine_Hoke.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #889: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More
+Published Date: Wed, 11 Nov 2026 17:30:00 -0000
+Description: This episode is the second half of my recent live Q&A. I cover what I’m doing to try to prevent Alzheimer’s, how to change when you can see exactly what’s keeping you stuck, staying hopeful as current events turn darker, what Quantified Self 2.0 would need to deliver, where psychedelics fit in my life now, how I think about “all-natural” vs. syn...
+Audio Stream URL: https://rss.art19.com/episodes/dff9adf5-703f-4763-992b-c45a1cb5152d.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: How The Best Overcome Fear
-Published Date: Sun, 14 Jan 2018 17:00:00 +0000
-Description: Welcome to another edition of The Tim Ferriss Radio Hour, where I share the habits and patterns of world-class performers revealed over nearly 300 interviews. In this episode, we'll explore fear. Specifically, how to manage, mitigate, and overcome fear, which is something I've battled for decades. This has been such a focal point of my life that...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_-_Fear.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: Lucky #888 — My Tour of Designing Luck in China, Japan, and Korea
+Published Date: Thu, 05 Nov 2026 20:30:00 -0000
+Description: For episode #888, I couldn’t resist going down a rabbit hole about the number eight and what it can tell us about luck, language, money, and fate. Join me for a nerdy tour of China, Japan, and Korea, including a million-dollar license plate, disappearing hotel floors, a casino room designed around one gambler’s birthday, and the lucky number hid...
+Audio Stream URL: https://rss.art19.com/episodes/07d7a417-7e0c-4fb4-be7b-f91a7f5471ce.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: Gretchen Rubin — Experiments in Happiness and Creativity
-Published Date: Wed, 10 Jan 2018 17:00:00 +0000
-Description: Gretchen Rubin (@gretchenrubin) is the author of several books, including the New York Times bestsellers The Four Tendencies, Better Than Before, The Happiness Project, and Happier at Home. She has an enormous readership, both in print and online, and her books have sold three million copies worldwide, in more than thirty languages. On her popul...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_-_Gretchen_Rubin.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #887: Q&A with Tim — The 4-Hour Workweek in a World of AI, Rebuilding Personal Agency, The 4-Hour Body After 40, and More
+Published Date: Tue, 20 Oct 2026 22:30:00 -0000
+Description: This episode explores what The 4-Hour Workweek looks like in the age of AI, rebuilding momentum when you’re stuck, navigating friendships, making room for serendipity, and much, much more.This episode is brought to you by:Incogni, which removes your personal data from the web, helping shield you from fraud, scams, and identity theft: Incogni.com...
+Audio Stream URL: https://rss.art19.com/episodes/eb8bf694-3e19-4de4-a26e-4d56f4aed161.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: How to Handle Information Overwhelm (And Social Media)
-Published Date: Thu, 04 Jan 2018 15:15:04 +0000
-Description: After reading Tools of Titans and Tribe of Mentors, many of you have asked me how I process all of the information I receive. This episode will help you manage information overwhelm, recommend techniques for dealing with social media, and answer a few questions that have been frequently asked about building a world-class network and writing book...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_-_How_to_Handle_Information_Overwhelm.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #886: The Random Show — AI Super Assistants, Boner Pills, Dream Engineering, Wizards, Supplements, Books, and More
+Published Date: Thu, 08 Oct 2026 17:30:00 -0000
+Description: In this edition of The Random Show, Tim and Kevin reunite in L.A. to talk AI super assistants that run your life over text message, agentic shopping, beta-alanine for climbing endurance, walnuts and sperm quality, dream engineering and anesthesia dreams, boner pills, man makeup, The Dark Wizard, Tim's upcoming book, a Jean-Claude Van Damme split...
+Audio Stream URL: https://rss.art19.com/episodes/12d57f31-7171-49ec-a53a-cb809153584a.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: Lessons from Bozoma Saint John — From Spike Lee to Uber, From Ghana to Silicon Valley
-Published Date: Wed, 27 Dec 2017 17:44:48 +0000
-Description: Bozoma Saint John (@badassboz) is the Chief Brand Officer at Uber. Until June 2017, she was a marketing executive at Apple Music after joining the company in its acquisition of Beats Music. In 2016, Billboard named her Female Executive of the Year, she appeared on Fortune's 40 under 40, and Fast Company's 100 Most Creative People. Bozoma was fea...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_Bozoma_Saint_John.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #885: How to Simplify Your Life — Tips from Oliver Burkeman, Chip Conley, Elizabeth Gilbert, and More 
+Published Date: Fri, 02 Oct 2026 00:00:00 -0000
+Description: Many of us feel like we’re drowning in invisible complexity. So I wanted to hit pause and ask a simple question: What are 1–3 decisions that could dramatically simplify my life?In this episode:Chip Conley shares how a near-death experience on stage changed his life.Greg McKeown reveals what a stormtrooper costume has to do with all the goddamn c...
+Audio Stream URL: https://rss.art19.com/episodes/3f4a3a80-d25a-4f6f-b5f6-fe67aad2a607.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: Terry Crews — How to Have, Do, and Be All You Want
-Published Date: Thu, 21 Dec 2017 03:48:14 +0000
-Description: Terry Crews (@terrycrews) is an actor and former NFL player (Los Angeles Rams, San Diego Chargers, Washington Redskins, and Philadelphia Eagles). His wide-ranging credits include the original viral Old Spice commercials, television series such as The Newsroom, Arrested Development, and Everybody Hates Chris, and films including White Chicks, The...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_-_Terry_Crews.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #884: How to Spot 10-Year Trends and Build Billion-Dollar Companies — Kevin Ryan of DoubleClick, MongoDB, Business Insider, and Many More
+Published Date: Thu, 24 Sep 2026 17:00:00 -0000
+Description: Kevin Ryan is one of the leading entrepreneurs and investors in New York. Often called the “Godfather of NYC tech,” he is the founder and CEO of AlleyCorp, a New York based venture capital firm that incubates and invests across healthcare, AI and software, consumer tech, deep tech, and more. Kevin is also the co-founder of several notable compan...
+Audio Stream URL: https://rss.art19.com/episodes/44f24cf5-59b3-4e96-99b5-13f029b035c6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 ----------------------------------------
-Episode Title: The Man Who Taught Me How to Invest
-Published Date: Wed, 13 Dec 2017 17:00:00 +0000
-Description: Mike Maples, Jr. (@m2jr) is the man who taught me how to invest. He's one of my favorite people and a personal mentor. He is a partner at Floodgate, a venture capital firm that specializes in micro-cap investments in startups. He has been on the Forbes Midas List since 2010 and named one of Fortune magazine's  "8 Rising VC Stars." Before becomin...
-Audio Stream URL: https://traffic.libsyn.com/secure/timferriss/The_Tim_Ferriss_Show_-_Mike_Maples.mp3?dest-id=189939
-Logo URL: https://static.libsyn.com/p/assets/5/a/8/7/5a87e01004b980c1/TimFerrissShowArt1400x1400.jpg
+Episode Title: #883: How to Legalize Medical Psychedelics in Your Country — Tania de Jong on The Playbook Behind Australia's World-First Breakthrough
+Published Date: Fri, 18 Sep 2026 19:30:00 -0000
+Description: My guest today is Tania de Jong, co-founder of Mind Medicine Australia. Tania and her husband, Peter, helped lead the push that, in 2023, made Australia the first country in the world to allow MDMA and psilocybin to be prescribed for psychiatric conditions. I wanted to understand how the hell they helped make that happen and what the rest of the...
+Audio Stream URL: https://rss.art19.com/episodes/8226a13e-77b3-4f59-98af-384d22ce645e.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 
 ========================================================================
 SHOW: The Daily
 ========================================================================
+----------------------------------------
+Episode Title: From Schumer to A.O.C.: The Democrats’ Generational Shift
+Published Date: Thu, 10 Dec 2026 10:50:27 +0000
+Description: Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid.The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of ...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
 ----------------------------------------
 Episode Title: Inside the Freakout Over Encryption
 Published Date: Wed, 9 Dec 2026 10:45:00 +0000
@@ -983,10 +989,4 @@ Episode Title: Life Inside Russia and Ukraine’s ‘Kill Zone’
 Published Date: Wed, 2 Dec 2026 10:45:00 +0000
 Description: As the war in Ukraine approaches its sixth year, the front line has stopped being a line at all. Instead, it has become a region dominated not by troops on the ground but by drones trained to shoot anything that moves.Constant Méheut, who reports on Ukraine for The New York Times, explains the so-called “kill zone” and how it has contributed to ...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/00d1c08c-c562-444a-bfa9-307fdbee6db6/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=00d1c08c-c562-444a-bfa9-307fdbee6db6&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: Abdul El-Sayed on Shaking Up Washington, and His Own Party
-Published Date: Tue, 1 Dec 2026 10:45:00 +0000
-Description: Abdul El-Sayed, Michigan’s newly elected senator, is already challenging the Democratic establishment — backing Chuck Schumer’s rival for Senate leader and arguing that the party’s problems go back decades, not just to President Trump. He’s also pitching universal health care as “TrumpCare,” betting that an unexpected alliance could turn a longs...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/932bd2ae-c7b8-4b25-86c3-cacbbbeaeb70/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=932bd2ae-c7b8-4b25-86c3-cacbbbeaeb70&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
