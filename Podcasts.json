@@ -1235,6 +1235,15 @@
   {
     "id": "the-daily--nyt--ep-1",
     "show_name": "The Daily",
+    "episode_title": "2026 Was the Year of …",
+    "pub_date": "Sun, 13 Dec 2026 11:00:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl",
+    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+    "description": "As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ..."
+  },
+  {
+    "id": "the-daily--nyt--ep-2",
+    "show_name": "The Daily",
     "episode_title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
     "pub_date": "Sat, 12 Dec 2026 11:00:00 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl",
@@ -1242,7 +1251,7 @@
     "description": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each episode will be ..."
   },
   {
-    "id": "the-daily--nyt--ep-2",
+    "id": "the-daily--nyt--ep-3",
     "show_name": "The Daily",
     "episode_title": "A Supreme Court Showdown on Deportations",
     "pub_date": "Fri, 11 Dec 2026 10:45:00 +0000",
@@ -1251,7 +1260,7 @@
     "description": "This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from.Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the ju..."
   },
   {
-    "id": "the-daily--nyt--ep-3",
+    "id": "the-daily--nyt--ep-4",
     "show_name": "The Daily",
     "episode_title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
     "pub_date": "Thu, 10 Dec 2026 10:50:27 +0000",
@@ -1260,7 +1269,7 @@
     "description": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid.The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of ..."
   },
   {
-    "id": "the-daily--nyt--ep-4",
+    "id": "the-daily--nyt--ep-5",
     "show_name": "The Daily",
     "episode_title": "Inside the Freakout Over Encryption",
     "pub_date": "Wed, 9 Dec 2026 10:45:00 +0000",
@@ -1269,7 +1278,7 @@
     "description": "In a set of coordinated warnings, America’s intelligence agencies and its major technology companies are sounding the alarm over the security of the encryption systems that protect money, messages and national security.Dustin Volz, a cybersecurity reporter for The New York Times, reveals what’s behind the freakout.Guest: Dustin Volz, who covers ..."
   },
   {
-    "id": "the-daily--nyt--ep-5",
+    "id": "the-daily--nyt--ep-6",
     "show_name": "The Daily",
     "episode_title": "The Secret Money Behind Trump’s D.C. Makeover",
     "pub_date": "Tue, 8 Dec 2026 10:46:05 +0000",
@@ -1278,7 +1287,7 @@
     "description": "Ever since President Trump announced his plans to renovate so much of Washington, a major question has been who will pay for all of it.David A. Fahrenthold, an investigative reporter at The New York Times, recently figured out a big part of that answer. He explains where $300 million in funding came from and why it matters.Guest: David A. Fahren..."
   },
   {
-    "id": "the-daily--nyt--ep-6",
+    "id": "the-daily--nyt--ep-7",
     "show_name": "The Daily",
     "episode_title": "El Niño Is Here, and It’s Brutal",
     "pub_date": "Mon, 7 Dec 2026 10:45:55 +0000",
@@ -1287,7 +1296,7 @@
     "description": "The El Niño that was expected to be the most severe on record has arrived and is turning the world’s weather upside down, from Indonesia to California to Peru.David Gelles, a climate reporter for The New York Times, takes us on a tour of its impacts and explains why it could be a harbinger of things to come.Guest: David Gelles, a reporter on the..."
   },
   {
-    "id": "the-daily--nyt--ep-7",
+    "id": "the-daily--nyt--ep-8",
     "show_name": "The Daily",
     "episode_title": "The End of the Cybertruck, a Culture War on Wheels",
     "pub_date": "Sun, 6 Dec 2026 11:00:00 +0000",
@@ -1296,7 +1305,7 @@
     "description": "Elon Musk, the chief executive of Tesla, announced last month that production of the Cybertruck would cease next year. The truck was made for only three years, but it took about $2 billion to produce. In the end, the Cybertruck failed to live up to Musk’s promises, and sales slumped. But over the truck’s short life, it still managed to make wave..."
   },
   {
-    "id": "the-daily--nyt--ep-8",
+    "id": "the-daily--nyt--ep-9",
     "show_name": "The Daily",
     "episode_title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
     "pub_date": "Sat, 5 Dec 2026 11:00:00 +0000",
@@ -1305,21 +1314,12 @@
     "description": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each ep..."
   },
   {
-    "id": "the-daily--nyt--ep-9",
+    "id": "the-daily--nyt--ep-10",
     "show_name": "The Daily",
     "episode_title": "The Public Interrogation of Jensen Huang",
     "pub_date": "Fri, 4 Dec 2026 10:48:51 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a943b539-08ea-4ebb-a59f-21c6e03a09a0/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a943b539-08ea-4ebb-a59f-21c6e03a09a0&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
     "description": "Senators questioned Jensen Huang aggressively on Thursday about his extramarital affairs and about potential national security threats related to his conduct.Tripp Mickle, who was in the hearing room, tells us what happened.Guest: Tripp Mickle, a Silicon Valley reporter for The New York Times.Background reading: Huang received a public scolding ..."
-  },
-  {
-    "id": "the-daily--nyt--ep-10",
-    "show_name": "The Daily",
-    "episode_title": "The Woman at the Center of the Nvidia Spy Saga",
-    "pub_date": "Thu, 3 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/504cd8cb-f020-4a7d-8dc1-84e6c3140276/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=504cd8cb-f020-4a7d-8dc1-84e6c3140276&feed=54nAGcIl",
-    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "Jensen Huang, the C.E.O. of Nvidia, will testify before Congress today. At the heart of the hearing will be the subject of Alice Huang, a woman he admitted to having an affair with. U.S. officials believe she was spying for China.Paul Mozur, who writes about global technology for The New York Times, explains what we know about Ms. Huang and what..."
   }
 ]

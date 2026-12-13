@@ -929,6 +929,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: 2026 Was the Year of …
+Published Date: Sun, 13 Dec 2026 11:00:00 +0000
+Description: As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: Sarah Huckabee Sanders Says MAGA Isn’t Dead
 Published Date: Sat, 12 Dec 2026 11:00:00 +0000
 Description: The governor of Arkansas and Trump loyalist on what comes next for Republicans.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview
@@ -983,10 +989,4 @@ Episode Title: The Public Interrogation of Jensen Huang
 Published Date: Fri, 4 Dec 2026 10:48:51 +0000
 Description: Senators questioned Jensen Huang aggressively on Thursday about his extramarital affairs and about potential national security threats related to his conduct.Tripp Mickle, who was in the hearing room, tells us what happened.Guest: Tripp Mickle, a Silicon Valley reporter for The New York Times.Background reading: Huang received a public scolding ...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/a943b539-08ea-4ebb-a59f-21c6e03a09a0/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=a943b539-08ea-4ebb-a59f-21c6e03a09a0&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: The Woman at the Center of the Nvidia Spy Saga
-Published Date: Thu, 3 Dec 2026 10:45:00 +0000
-Description: Jensen Huang, the C.E.O. of Nvidia, will testify before Congress today. At the heart of the hearing will be the subject of Alice Huang, a woman he admitted to having an affair with. U.S. officials believe she was spying for China.Paul Mozur, who writes about global technology for The New York Times, explains what we know about Ms. Huang and what...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/504cd8cb-f020-4a7d-8dc1-84e6c3140276/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=504cd8cb-f020-4a7d-8dc1-84e6c3140276&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
