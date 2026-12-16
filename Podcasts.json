@@ -272,6 +272,15 @@
   {
     "id": "npr-short-wave--science--ep-1",
     "show_name": "Short Wave",
+    "episode_title": "2027 science to watch, plus 2026's biggest stories",
+    "pub_date": "Wed, 16 Dec 2026 08:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+    "description": "What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang, Nat..."
+  },
+  {
+    "id": "npr-short-wave--science--ep-2",
+    "show_name": "Short Wave",
     "episode_title": "They tried psychedelics. The complications lingered",
     "pub_date": "Tue, 15 Dec 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777",
@@ -279,7 +288,7 @@
     "description": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the ..."
   },
   {
-    "id": "npr-short-wave--science--ep-2",
+    "id": "npr-short-wave--science--ep-3",
     "show_name": "Short Wave",
     "episode_title": "What's wrong with the carbon cycle?",
     "pub_date": "Mon, 14 Dec 2026 08:00:00 +0000",
@@ -288,7 +297,7 @@
     "description": "Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist Emily Zakem introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we co..."
   },
   {
-    "id": "npr-short-wave--science--ep-3",
+    "id": "npr-short-wave--science--ep-4",
     "show_name": "Short Wave",
     "episode_title": "Two surprising ways your sleep changes your health",
     "pub_date": "Fri, 11 Dec 2026 08:00:00 +0000",
@@ -297,7 +306,7 @@
     "description": "Most of us have heard that sleep is important. But it’s easy to let our sleep get derailed. Maybe we’re scrolling in bed, talking on the phone or dozing on the couch after dinner. Public health messaging about sleep has typically centered on how many hours a night you get. But new studies are increasingly shifting the focus toward sleep regulari..."
   },
   {
-    "id": "npr-short-wave--science--ep-4",
+    "id": "npr-short-wave--science--ep-5",
     "show_name": "Short Wave",
     "episode_title": "The big problem with using AI in science",
     "pub_date": "Wed, 09 Dec 2026 08:00:00 +0000",
@@ -306,7 +315,7 @@
     "description": "In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: protein folding, the Navier-Stokes problem, and most recently, the Riemann hypothesis. But we don’t always know how the neural networks got there… or whether they understand the pri..."
   },
   {
-    "id": "npr-short-wave--science--ep-5",
+    "id": "npr-short-wave--science--ep-6",
     "show_name": "Short Wave",
     "episode_title": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss",
     "pub_date": "Tue, 08 Dec 2026 08:00:00 +0000",
@@ -315,7 +324,7 @@
     "description": "Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headpho..."
   },
   {
-    "id": "npr-short-wave--science--ep-6",
+    "id": "npr-short-wave--science--ep-7",
     "show_name": "Short Wave",
     "episode_title": "Fluffy stars, space rainbows, and the origin of carbon",
     "pub_date": "Mon, 07 Dec 2026 08:00:00 +0000",
@@ -324,7 +333,7 @@
     "description": "Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist Madeleine McKenzie takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary ..."
   },
   {
-    "id": "npr-short-wave--science--ep-7",
+    "id": "npr-short-wave--science--ep-8",
     "show_name": "Short Wave",
     "episode_title": "Superintelligence predictions + test-driving personal AI agents  | Machine Gods",
     "pub_date": "Sat, 05 Dec 2026 08:00:00 +0000",
@@ -333,7 +342,7 @@
     "description": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they..."
   },
   {
-    "id": "npr-short-wave--science--ep-8",
+    "id": "npr-short-wave--science--ep-9",
     "show_name": "Short Wave",
     "episode_title": "The math and magic of a Rubik’s cube",
     "pub_date": "Fri, 04 Dec 2026 08:00:00 +0000",
@@ -342,22 +351,13 @@
     "description": "The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. Roman Chavez loved Rubik’s Cubes so much, he fo..."
   },
   {
-    "id": "npr-short-wave--science--ep-9",
+    "id": "npr-short-wave--science--ep-10",
     "show_name": "Short Wave",
     "episode_title": "Could we treat cancer with personalized vaccines?",
     "pub_date": "Wed, 02 Dec 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=694&size=11109399",
     "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
     "description": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are h..."
-  },
-  {
-    "id": "npr-short-wave--science--ep-10",
-    "show_name": "Short Wave",
-    "episode_title": "Are mushroom supplements legit?",
-    "pub_date": "Tue, 01 Dec 2026 08:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/edf65996-7669-4705-8a42-9eee467d22dd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=edf65996-7669-4705-8a42-9eee467d22dd&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050957&p=510351&d=605&size=9690009",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
-    "description": "Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims?Science reporter Ari Daniel takes us through th..."
   },
   {
     "id": "the-history-of-rome-ep-1",
@@ -785,6 +785,15 @@
   {
     "id": "npr-planet-money-ep-1",
     "show_name": "Planet Money",
+    "episode_title": "The rise of gift guides and the shop slop industrial complex",
+    "pub_date": "Wed, 16 Dec 2026 08:00:00 +0000",
+    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
+    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+    "description": "‘Tis the season … of gift guides! Why are so many publications now spamming us with articles like “The 26 Best Gifts For Your Guinea Pig” or “18 Things For Your Uncle’s Brother’s Cousin’s Father?” The answer lies in the fine print. Many gift guides will tell you that they may earn a commission if you buy one of their recommended products. In fac..."
+  },
+  {
+    "id": "npr-planet-money-ep-2",
+    "show_name": "Planet Money",
     "episode_title": "Beach houses are falling into the ocean. And you’re paying for it",
     "pub_date": "Sat, 12 Dec 2026 01:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
@@ -792,7 +801,7 @@
     "description": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? On today’s show, NPR's Rebecca Hersher digs into the upside..."
   },
   {
-    "id": "npr-planet-money-ep-2",
+    "id": "npr-planet-money-ep-3",
     "show_name": "Planet Money",
     "episode_title": "The most important number in the economy is acting weird right now",
     "pub_date": "Wed, 09 Dec 2026 08:00:00 +0000",
@@ -801,7 +810,7 @@
     "description": "There is a number that rules our economic lives, and it’s been acting very weird this year. It’s called the 10-year Treasury rate, and it’s essentially the benchmark interest rate for long term borrowing. (Think mortgages, car loans, student loans.) In October, this number reached levels we hadn’t seen in two decades. And that’s big news. Becaus..."
   },
   {
-    "id": "npr-planet-money-ep-3",
+    "id": "npr-planet-money-ep-4",
     "show_name": "Planet Money",
     "episode_title": "How Warren Buffett actually got rich ",
     "pub_date": "Fri, 04 Dec 2026 22:35:02 +0000",
@@ -810,7 +819,7 @@
     "description": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shap..."
   },
   {
-    "id": "npr-planet-money-ep-4",
+    "id": "npr-planet-money-ep-5",
     "show_name": "Planet Money",
     "episode_title": "Remembering Warren Buffett’s big bet",
     "pub_date": "Wed, 02 Dec 2026 08:00:00 +0000",
@@ -819,7 +828,7 @@
     "description": "Warren Buffett has died. And at Planet Money, we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most b..."
   },
   {
-    "id": "npr-planet-money-ep-5",
+    "id": "npr-planet-money-ep-6",
     "show_name": "Planet Money",
     "episode_title": "The economics of podcasting and NPR+",
     "pub_date": "Fri, 27 Nov 2026 22:00:00 +0000",
@@ -828,7 +837,7 @@
     "description": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also e..."
   },
   {
-    "id": "npr-planet-money-ep-6",
+    "id": "npr-planet-money-ep-7",
     "show_name": "Planet Money",
     "episode_title": "How to steal a truckload of bourbon and not get caught",
     "pub_date": "Wed, 25 Nov 2026 08:00:00 +0000",
@@ -837,7 +846,7 @@
     "description": "Half a million dollars worth of bourbon – gone. $102,000 worth of turkey. 3,000 pounds of seafood. $100 million worth of data center freight. The nerve center that enables trucks to move all our food and goods – is under attack. And we don’t just mean Bonnie and Clyde style. Today’s cargo thieves have gotten way more sophisticated. Today on the ..."
   },
   {
-    "id": "npr-planet-money-ep-7",
+    "id": "npr-planet-money-ep-8",
     "show_name": "Planet Money",
     "episode_title": "You Can Seize Everything (The U.S. is reviving pirate law)",
     "pub_date": "Fri, 20 Nov 2026 22:00:00 +0000",
@@ -846,7 +855,7 @@
     "description": "The U.S. is working on bringing back the ancient maritime practice of prize law — which allowed for privateers, or more recently, navies, to seize enemy-linked ships, and quickly sell them off. Why? Well, the U.S. has been seizing lots of big boats — oil tankers linked to Iran and Venezuela — in what the Pentagon calls an effort to disrupt ‘illi..."
   },
   {
-    "id": "npr-planet-money-ep-8",
+    "id": "npr-planet-money-ep-9",
     "show_name": "Planet Money",
     "episode_title": "Two ways big bets on data centers might affect you (Two Indicators)",
     "pub_date": "Wed, 18 Nov 2026 08:00:00 +0000",
@@ -855,22 +864,13 @@
     "description": "Your money might be fueling the AI boom … just as some AI data center bets are starting to look riskier. If you own stocks, that money is likely tied up in giant tech companies like Microsoft and Nvidia. And if your 401(k) has money invested in the US bond fund, you might be lending tech companies the money to build data centers. Today on the sh..."
   },
   {
-    "id": "npr-planet-money-ep-9",
+    "id": "npr-planet-money-ep-10",
     "show_name": "Planet Money",
     "episode_title": "Are wildfires making the future uninsurable?",
     "pub_date": "Fri, 13 Nov 2026 23:49:12 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4bb23a81-c77c-46d0-a3bc-f001ff4783d0/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4bb23a81-c77c-46d0-a3bc-f001ff4783d0&feed=hvWWWzRv&t=podcast&e=nx-s1-6040434&p=510289&d=2470&size=39525630",
     "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
     "description": "Over the past decade, increasingly catastrophic wildfires have wrought unprecedented destruction and upended the basic math of the insurance industry. In some of the riskiest parts of the country, homeowners have seen spiking premiums or lost their coverage altogether.Today on the show, we travel to the forested foothills of Northern California ..."
-  },
-  {
-    "id": "npr-planet-money-ep-10",
-    "show_name": "Planet Money",
-    "episode_title": "How bodegas led to the Yemeni coffeehouse explosion",
-    "pub_date": "Wed, 11 Nov 2026 13:03:29 +0000",
-    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/2b2b7650-a4cf-405c-89a0-9c4dc4e2daf7/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=2b2b7650-a4cf-405c-89a0-9c4dc4e2daf7&feed=hvWWWzRv&t=podcast&e=nx-s1-6036839&p=510289&d=1441&size=23060985",
-    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
-    "description": "There is a long-standing tradition of different immigrant groups arriving in the U.S. and specializing in one particular type of business. Think, nail salons run by people from Vietnam or Gujarati Indians owning motels and hotels.Yemenis are another immigrant community that has largely clustered around one industry, in their case, bodegas and sm..."
   },
   {
     "id": "how-i-built-this-with-guy-raz-ep-1",
@@ -1235,6 +1235,15 @@
   {
     "id": "the-daily--nyt--ep-1",
     "show_name": "The Daily",
+    "episode_title": "A New, Fragile Coalition Takes Power in Israel",
+    "pub_date": "Wed, 16 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl",
+    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+    "description": "After an election that ousted Israel’s longest-serving prime minister, Benjamin Netanyahu, a big question is whether his replacement, Gadi Eisenkot, can heal a divided country.Aaron Boxerman, a reporter covering Israel and Gaza for The New York Times, explains why Mr. Eisenkot’s government is so fragile, what challenges he faces and what Mr. Net..."
+  },
+  {
+    "id": "the-daily--nyt--ep-2",
+    "show_name": "The Daily",
     "episode_title": "The Toll of E.P.A. Rollbacks in One Texas Town",
     "pub_date": "Tue, 15 Dec 2026 10:45:00 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=54nAGcIl",
@@ -1242,7 +1251,7 @@
     "description": "As part of a major push to deregulate many sectors of the federal government, the Trump administration has taken aim squarely at the Environmental Protection Agency. It has gutted environmental rules and put former industry lobbyists in charge of regulating companies they used to represent.Eric Lipton, an investigative reporter for The New York ..."
   },
   {
-    "id": "the-daily--nyt--ep-2",
+    "id": "the-daily--nyt--ep-3",
     "show_name": "The Daily",
     "episode_title": "How a Tiny Chip Became America’s Biggest Weapon",
     "pub_date": "Mon, 14 Dec 2026 10:45:00 +0000",
@@ -1251,7 +1260,7 @@
     "description": "At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom.Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so f..."
   },
   {
-    "id": "the-daily--nyt--ep-3",
+    "id": "the-daily--nyt--ep-4",
     "show_name": "The Daily",
     "episode_title": "2026 Was the Year of …",
     "pub_date": "Sun, 13 Dec 2026 11:00:00 +0000",
@@ -1260,7 +1269,7 @@
     "description": "As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ..."
   },
   {
-    "id": "the-daily--nyt--ep-4",
+    "id": "the-daily--nyt--ep-5",
     "show_name": "The Daily",
     "episode_title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
     "pub_date": "Sat, 12 Dec 2026 11:00:00 +0000",
@@ -1269,7 +1278,7 @@
     "description": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each episode will be ..."
   },
   {
-    "id": "the-daily--nyt--ep-5",
+    "id": "the-daily--nyt--ep-6",
     "show_name": "The Daily",
     "episode_title": "A Supreme Court Showdown on Deportations",
     "pub_date": "Fri, 11 Dec 2026 10:45:00 +0000",
@@ -1278,7 +1287,7 @@
     "description": "This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from.Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the ju..."
   },
   {
-    "id": "the-daily--nyt--ep-6",
+    "id": "the-daily--nyt--ep-7",
     "show_name": "The Daily",
     "episode_title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
     "pub_date": "Thu, 10 Dec 2026 10:50:27 +0000",
@@ -1287,7 +1296,7 @@
     "description": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid.The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of ..."
   },
   {
-    "id": "the-daily--nyt--ep-7",
+    "id": "the-daily--nyt--ep-8",
     "show_name": "The Daily",
     "episode_title": "Inside the Freakout Over Encryption",
     "pub_date": "Wed, 9 Dec 2026 10:45:00 +0000",
@@ -1296,7 +1305,7 @@
     "description": "In a set of coordinated warnings, America’s intelligence agencies and its major technology companies are sounding the alarm over the security of the encryption systems that protect money, messages and national security.Dustin Volz, a cybersecurity reporter for The New York Times, reveals what’s behind the freakout.Guest: Dustin Volz, who covers ..."
   },
   {
-    "id": "the-daily--nyt--ep-8",
+    "id": "the-daily--nyt--ep-9",
     "show_name": "The Daily",
     "episode_title": "The Secret Money Behind Trump’s D.C. Makeover",
     "pub_date": "Tue, 8 Dec 2026 10:46:05 +0000",
@@ -1305,21 +1314,12 @@
     "description": "Ever since President Trump announced his plans to renovate so much of Washington, a major question has been who will pay for all of it.David A. Fahrenthold, an investigative reporter at The New York Times, recently figured out a big part of that answer. He explains where $300 million in funding came from and why it matters.Guest: David A. Fahren..."
   },
   {
-    "id": "the-daily--nyt--ep-9",
+    "id": "the-daily--nyt--ep-10",
     "show_name": "The Daily",
     "episode_title": "El Niño Is Here, and It’s Brutal",
     "pub_date": "Mon, 7 Dec 2026 10:45:55 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
     "description": "The El Niño that was expected to be the most severe on record has arrived and is turning the world’s weather upside down, from Indonesia to California to Peru.David Gelles, a climate reporter for The New York Times, takes us on a tour of its impacts and explains why it could be a harbinger of things to come.Guest: David Gelles, a reporter on the..."
-  },
-  {
-    "id": "the-daily--nyt--ep-10",
-    "show_name": "The Daily",
-    "episode_title": "The End of the Cybertruck, a Culture War on Wheels",
-    "pub_date": "Sun, 6 Dec 2026 11:00:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/db9e43d3-2071-4221-a425-18d40113d1dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=db9e43d3-2071-4221-a425-18d40113d1dd&feed=54nAGcIl",
-    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "Elon Musk, the chief executive of Tesla, announced last month that production of the Cybertruck would cease next year. The truck was made for only three years, but it took about $2 billion to produce. In the end, the Cybertruck failed to live up to Musk’s promises, and sales slumped. But over the truck’s short life, it still managed to make wave..."
   }
 ]
