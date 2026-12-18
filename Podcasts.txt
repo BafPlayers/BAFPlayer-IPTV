@@ -73,6 +73,12 @@ Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b2
 SHOW: Science Vs
 ========================================================================
 ----------------------------------------
+Episode Title: Strength Training: Should We All Be Lifting Heavy?
+Published Date: Thu, 17 Dec 2026 10:00:00 -0000
+Description: The wellfluencers have set their sights on weight lifting, saying that it’s the absolute best thing you can do to be healthy. And if you’re not sure how to do it, don’t worry: There’s a TON of advice about exactly how to set up your routine — some of which sounds very science-y! For example, we’re hearing that our hormones really matter here. If...
+Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT4504234982.mp3
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+----------------------------------------
 Episode Title: Why Aliens (Probably) Exist, with Dr. Hakeem Oluseyi
 Published Date: Thu, 10 Dec 2026 10:00:00 -0000
 Description: Life on Earth is one of a kind! It took evolution billions of years to cook up all the creatures that we take for granted. But we humans aren’t just satisfied with knowing about life on our planet — we’re obsessed with finding out if there are any other critters crawling around the cosmos. Are we really alone in the universe? We ponder these big...
@@ -125,12 +131,6 @@ Episode Title: Collagen Peptides: Should You Take Them?
 Published Date: Thu, 08 Oct 2026 09:00:00 -0000
 Description: Collagen peptides!! Can they make you look younger and be healthier? It feels like everyone wants to be bursting with collagen, and apparently the way to do it is by scooping up that white powder of collagen peptides and guzzling it down. Do that, and — according to the wellfluencers — not only will your skin be as bouncy as a baby's bottom, but...
 Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT7411697549.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-----------------------------------------
-Episode Title: Why We Never Forget Our Teen Years, with Dr. Lisa Damour
-Published Date: Thu, 01 Oct 2026 09:00:00 -0000
-Description: Our brains go completely WILD when we go through our teenage years. It’s a time where it feels like every disagreement with our parents turns into World War III, and every idea that could get us killed sounds like the most fun we could ever have. In this episode, we get into the science of what the brain is doing during the teenage years with cl...
-Audio Stream URL: https://chrt.fm/track/15E3G4/traffic.megaphone.fm/GLT3008509393.mp3
 Logo URL: https://megaphone-images.spotifycdn.com/podcasts/f521b120-2c30-11e6-b5f3-63ee984ee1a4/image/e7470287efbfa0aff068175bb6c31805.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
@@ -201,6 +201,12 @@ Logo URL: https://static.libsyn.com/p/assets/0/2/6/2/0262ad5cfd2b3da4/astronomy_
 SHOW: Short Wave
 ========================================================================
 ----------------------------------------
+Episode Title: How realistic is Dune? Scientists weigh in
+Published Date: Fri, 18 Dec 2026 08:00:00 +0000
+Description: Dune: Part Three is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us throug...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8fd2eba5-c63e-47c3-a170-850cd902794e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8fd2eba5-c63e-47c3-a170-850cd902794e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6080216&p=510351&d=721&size=11548697
+Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: 2027 science to watch, plus 2026's biggest stories
 Published Date: Wed, 16 Dec 2026 08:00:00 +0000
 Description: What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang, Nat...
@@ -253,12 +259,6 @@ Episode Title: The math and magic of a Rubik’s cube
 Published Date: Fri, 04 Dec 2026 08:00:00 +0000
 Description: The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. Roman Chavez loved Rubik’s Cubes so much, he fo...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/f89e1450-1451-40e6-bdd4-2fc872abc7df/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=f89e1450-1451-40e6-bdd4-2fc872abc7df&feed=F0qJcgXZ&t=podcast&e=nx-s1-6062498&p=510351&d=814&size=13026160
-Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: Could we treat cancer with personalized vaccines?
-Published Date: Wed, 02 Dec 2026 08:00:00 +0000
-Description: It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are h...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=694&size=11109399
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -393,6 +393,12 @@ Logo URL: https://static.libsyn.com/p/assets/1/d/9/4/1d946f34af4d1ee6/logo1.jpg
 SHOW: In Our Time
 ========================================================================
 ----------------------------------------
+Episode Title: The Pre-Raphaelites
+Published Date: Thu, 17 Dec 2026 09:45:00 +0000
+Description: Often known for cascades of glowing red hair, critical controversy, and complicated interpersonal relationships, the Pre-Raphaelites have also been called Britain's first modern art movement. In 1849, paintings were exhibited at London's Royal Academy with cryptic initials hidden within the images: PRB. At first, the secret society of radical yo...
+Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pnlmn4.mp3
+Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
+----------------------------------------
 Episode Title: Archive: The Restoration
 Published Date: Mon, 14 Dec 2026 09:45:00 +0000
 Description: On 29th May 1660, on his thirtieth birthday, Charles II rode into London on horseback and was restored to the thrones of England and Wales, of Scotland and of Ireland.
@@ -447,12 +453,6 @@ Episode Title: Archive: Frederick Douglass
 Published Date: Mon, 16 Nov 2026 09:45:00 +0000
 Description: Frederick Douglass was born into slavery in Maryland in 1818 and, once he had escaped, became one of that century's most prominent abolitionists.  In this archive episode, first broadcast in 2018, Melvyn Bragg and his guests discuss Douglass’ life and ideas.  He was such a good orator, his opponents doubted his story, but he told it in grim deta...
 Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0phgb8l.mp3
-Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
-----------------------------------------
-Episode Title: The Battle of Antietam
-Published Date: Thu, 12 Nov 2026 09:45:00 +0000
-Description: Misha Glenny and guests discuss The Battle of Antietam, the single deadliest day of the American Civil War. The battle took place on 17th September 1862, less than 100 miles from Washington D.C. The conflict had been going on for over a year, and there had been a string of successes by the rebel Confederate Army against Union forces. The Confede...
-Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pgmdgv.mp3
 Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
 
 ========================================================================
@@ -712,6 +712,12 @@ Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9b
 SHOW: TED Radio Hour
 ========================================================================
 ----------------------------------------
+Episode Title: What if AI goes right?
+Published Date: Fri, 18 Dec 2026 08:00:00 +0000
+Description: Even if AI delivers on its most utopian promises, where does that leave us? Tech entrepreneur Scott Phoenix argues that humanity faces an extraordinary choice about its own evolution. Plus, as she wraps up her time as host, Manoush Zomorodi shares a personal manifesto for living in the age of AI. Support public media with NPR+ and enjoy perks fo...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/c8294126-5ba3-46e0-aed4-2487048506c4/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=c8294126-5ba3-46e0-aed4-2487048506c4&feed=gGUt_fS1&t=podcast&e=nx-s1-6081532&p=510298&d=3048&size=48775045
+Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: What risks are worth taking?
 Published Date: Fri, 11 Dec 2026 08:00:00 +0000
 Description: How do we make decisions about our professional lives when the future of work is so uncertain? This hour, TED speakers rethink ambition, risk and what makes work worthwhile. Guests include leadership advisor Molly Graham, author Oliver Burkeman and behavioral scientist Ayelet Fishbach.Support public media with NPR+ and enjoy perks for over 25 po...
@@ -764,12 +770,6 @@ Episode Title: Have we forgotten how to play?
 Published Date: Fri, 16 Oct 2026 07:00:00 +0000
 Description: Play is how we evolved to learn, solve problems, and navigate the world. So why do we treat it as optional? This hour, the science of play — and what happens when we don’t get enough of it.Guests include psychology researcher Peter Gray, sailor and social activist Tracy Edwards and photographer Stefen Chow.Support public media with NPR+ and enjo...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/f5fee0c8-3954-426f-aa1e-f71315973eb5/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=f5fee0c8-3954-426f-aa1e-f71315973eb5&feed=gGUt_fS1&t=podcast&e=nx-s1-6001767&p=510298&d=2979&size=47666199
-Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: The shocking power of tiny things
-Published Date: Fri, 09 Oct 2026 07:00:00 +0000
-Description: You don't need to be big and boisterous to pack a punch. This hour, TED speakers explore the surprising strength of all things minuscule and fleeting. Guests include microbiologist Anne Madden, cognitive scientist Lera Boroditsky, former educator YeYoon Kim and former industrial engineer and Zen Buddhist monk Bart Weetjens.Original broadcast dat...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/6dc12426-41e1-469b-b6b4-b7c33a5b5f0e/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=6dc12426-41e1-469b-b6b4-b7c33a5b5f0e&feed=gGUt_fS1&t=podcast&e=nx-s1-5995249&p=510298&d=2979&size=47666200
 Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -867,6 +867,12 @@ Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fri
 SHOW: The Tim Ferriss Show
 ========================================================================
 ----------------------------------------
+Episode Title: #894: The Brain Health Episode — Dr. Rhonda Patrick and Tim Compare Notes on Trying to Lower Alzheimer’s and Parkinson’s Risk with Food, Supplements, Fasting, Exercise, and Sleep 
+Published Date: Thu, 17 Dec 2026 21:30:00 -0000
+Description: Rhonda Patrick, Ph.D. (@foundmyfitness) is a biomedical scientist and the founder of FoundMyFitness, a platform dedicated to delivering rigorous, evidence-based insights on improving healthspan and mitigating age-related diseases. Through her podcast, website, and YouTube channel, reaching millions globally, she translates complex science into a...
+Audio Stream URL: https://rss.art19.com/episodes/6f13c153-d0bf-4820-8cdb-47db7cdb8d4b.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
+Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
+----------------------------------------
 Episode Title: #893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More
 Published Date: Thu, 10 Dec 2026 22:00:00 -0000
 Description: Dr. Jonathan Downar is an Adjunct Professor in the Department of Psychiatry and Institute of Medical Science at the University of Toronto. A clinician and scientist in the field of TMS (transcranial magnetic stimulation) since 2010, he has directly supervised the treatment of more than 5,000 patients with TMS and has published more than 200 peer...
@@ -920,16 +926,16 @@ Published Date: Fri, 02 Oct 2026 00:00:00 -0000
 Description: Many of us feel like we’re drowning in invisible complexity. So I wanted to hit pause and ask a simple question: What are 1–3 decisions that could dramatically simplify my life?In this episode:Chip Conley shares how a near-death experience on stage changed his life.Greg McKeown reveals what a stormtrooper costume has to do with all the goddamn c...
 Audio Stream URL: https://rss.art19.com/episodes/3f4a3a80-d25a-4f6f-b5f6-fe67aad2a607.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
 Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
-----------------------------------------
-Episode Title: #884: How to Spot 10-Year Trends and Build Billion-Dollar Companies — Kevin Ryan of DoubleClick, MongoDB, Business Insider, and Many More
-Published Date: Thu, 24 Sep 2026 17:00:00 -0000
-Description: Kevin Ryan is one of the leading entrepreneurs and investors in New York. Often called the “Godfather of NYC tech,” he is the founder and CEO of AlleyCorp, a New York based venture capital firm that incubates and invests across healthcare, AI and software, consumer tech, deep tech, and more. Kevin is also the co-founder of several notable compan...
-Audio Stream URL: https://rss.art19.com/episodes/44f24cf5-59b3-4e96-99b5-13f029b035c6.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c
-Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-625e-4abe-993c-a57228b28dbe/91cb53ae0d5dbb379b9dffecf0a772593891d0d09bbe6d90ee746edbdb79e3ec75584f2ceb8260e9f675a90c05419b9b99842a76905b686f0f51c1a9d3e227ab.jpeg
 
 ========================================================================
 SHOW: The Daily
 ========================================================================
+----------------------------------------
+Episode Title: The Killing of Jacky Liang and the Reckoning It Provoked
+Published Date: Thu, 17 Dec 2026 10:45:00 +0000
+Description: The killing of Liang Jiecai, a 42-year-old Chinese immigrant who was known as Jacky, on the New York City subway last month touched off waves of anger, protest and finger-pointing.Emails were pouring in, asking us to cover what had happened and saying that we were missing an important story. So today, we talk to one of our listeners about her ve...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/3c5e8a14-1403-4804-a4e6-0011cd25e83a/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=3c5e8a14-1403-4804-a4e6-0011cd25e83a&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
 ----------------------------------------
 Episode Title: A New, Fragile Coalition Takes Power in Israel
 Published Date: Wed, 16 Dec 2026 10:45:00 +0000
@@ -984,10 +990,4 @@ Episode Title: The Secret Money Behind Trump’s D.C. Makeover
 Published Date: Tue, 8 Dec 2026 10:46:05 +0000
 Description: Ever since President Trump announced his plans to renovate so much of Washington, a major question has been who will pay for all of it.David A. Fahrenthold, an investigative reporter at The New York Times, recently figured out a big part of that answer. He explains where $300 million in funding came from and why it matters.Guest: David A. Fahren...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/b94d6a8e-cc04-4b96-8482-22193ba5b6dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=b94d6a8e-cc04-4b96-8482-22193ba5b6dd&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: El Niño Is Here, and It’s Brutal
-Published Date: Mon, 7 Dec 2026 10:45:55 +0000
-Description: The El Niño that was expected to be the most severe on record has arrived and is turning the world’s weather upside down, from Indonesia to California to Peru.David Gelles, a climate reporter for The New York Times, takes us on a tour of its impacts and explains why it could be a harbinger of things to come.Guest: David Gelles, a reporter on the...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
