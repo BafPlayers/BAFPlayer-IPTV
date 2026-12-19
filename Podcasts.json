@@ -785,6 +785,15 @@
   {
     "id": "npr-planet-money-ep-1",
     "show_name": "Planet Money",
+    "episode_title": "Beware: the skincare sales trap",
+    "pub_date": "Sat, 19 Dec 2026 01:30:47 +0000",
+    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236",
+    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+    "description": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French name (Voupre! Pearl de Flore!), you may want to tell them to walk the other way, says NPR’s investigative team.NPR reporters Caley Fox Shannon and Monika Evs..."
+  },
+  {
+    "id": "npr-planet-money-ep-2",
+    "show_name": "Planet Money",
     "episode_title": "The rise of gift guides and the shop slop industrial complex",
     "pub_date": "Wed, 16 Dec 2026 08:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
@@ -792,7 +801,7 @@
     "description": "‘Tis the season … of gift guides! Why are so many publications now spamming us with articles like “The 26 Best Gifts For Your Guinea Pig” or “18 Things For Your Uncle’s Brother’s Cousin’s Father?” The answer lies in the fine print. Many gift guides will tell you that they may earn a commission if you buy one of their recommended products. In fac..."
   },
   {
-    "id": "npr-planet-money-ep-2",
+    "id": "npr-planet-money-ep-3",
     "show_name": "Planet Money",
     "episode_title": "Beach houses are falling into the ocean. And you’re paying for it",
     "pub_date": "Sat, 12 Dec 2026 01:00:00 +0000",
@@ -801,7 +810,7 @@
     "description": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? On today’s show, NPR's Rebecca Hersher digs into the upside..."
   },
   {
-    "id": "npr-planet-money-ep-3",
+    "id": "npr-planet-money-ep-4",
     "show_name": "Planet Money",
     "episode_title": "The most important number in the economy is acting weird right now",
     "pub_date": "Wed, 09 Dec 2026 08:00:00 +0000",
@@ -810,7 +819,7 @@
     "description": "There is a number that rules our economic lives, and it’s been acting very weird this year. It’s called the 10-year Treasury rate, and it’s essentially the benchmark interest rate for long term borrowing. (Think mortgages, car loans, student loans.) In October, this number reached levels we hadn’t seen in two decades. And that’s big news. Becaus..."
   },
   {
-    "id": "npr-planet-money-ep-4",
+    "id": "npr-planet-money-ep-5",
     "show_name": "Planet Money",
     "episode_title": "How Warren Buffett actually got rich ",
     "pub_date": "Fri, 04 Dec 2026 22:35:02 +0000",
@@ -819,7 +828,7 @@
     "description": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shap..."
   },
   {
-    "id": "npr-planet-money-ep-5",
+    "id": "npr-planet-money-ep-6",
     "show_name": "Planet Money",
     "episode_title": "Remembering Warren Buffett’s big bet",
     "pub_date": "Wed, 02 Dec 2026 08:00:00 +0000",
@@ -828,7 +837,7 @@
     "description": "Warren Buffett has died. And at Planet Money, we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most b..."
   },
   {
-    "id": "npr-planet-money-ep-6",
+    "id": "npr-planet-money-ep-7",
     "show_name": "Planet Money",
     "episode_title": "The economics of podcasting and NPR+",
     "pub_date": "Fri, 27 Nov 2026 22:00:00 +0000",
@@ -837,7 +846,7 @@
     "description": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also e..."
   },
   {
-    "id": "npr-planet-money-ep-7",
+    "id": "npr-planet-money-ep-8",
     "show_name": "Planet Money",
     "episode_title": "How to steal a truckload of bourbon and not get caught",
     "pub_date": "Wed, 25 Nov 2026 08:00:00 +0000",
@@ -846,7 +855,7 @@
     "description": "Half a million dollars worth of bourbon – gone. $102,000 worth of turkey. 3,000 pounds of seafood. $100 million worth of data center freight. The nerve center that enables trucks to move all our food and goods – is under attack. And we don’t just mean Bonnie and Clyde style. Today’s cargo thieves have gotten way more sophisticated. Today on the ..."
   },
   {
-    "id": "npr-planet-money-ep-8",
+    "id": "npr-planet-money-ep-9",
     "show_name": "Planet Money",
     "episode_title": "You Can Seize Everything (The U.S. is reviving pirate law)",
     "pub_date": "Fri, 20 Nov 2026 22:00:00 +0000",
@@ -855,22 +864,13 @@
     "description": "The U.S. is working on bringing back the ancient maritime practice of prize law — which allowed for privateers, or more recently, navies, to seize enemy-linked ships, and quickly sell them off. Why? Well, the U.S. has been seizing lots of big boats — oil tankers linked to Iran and Venezuela — in what the Pentagon calls an effort to disrupt ‘illi..."
   },
   {
-    "id": "npr-planet-money-ep-9",
+    "id": "npr-planet-money-ep-10",
     "show_name": "Planet Money",
     "episode_title": "Two ways big bets on data centers might affect you (Two Indicators)",
     "pub_date": "Wed, 18 Nov 2026 08:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/b19ce1fb-95ca-4339-9f74-93cd72d20032/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=b19ce1fb-95ca-4339-9f74-93cd72d20032&feed=hvWWWzRv&t=podcast&e=nx-s1-6044772&p=510289&d=1108&size=17739090",
     "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
     "description": "Your money might be fueling the AI boom … just as some AI data center bets are starting to look riskier. If you own stocks, that money is likely tied up in giant tech companies like Microsoft and Nvidia. And if your 401(k) has money invested in the US bond fund, you might be lending tech companies the money to build data centers. Today on the sh..."
-  },
-  {
-    "id": "npr-planet-money-ep-10",
-    "show_name": "Planet Money",
-    "episode_title": "Are wildfires making the future uninsurable?",
-    "pub_date": "Fri, 13 Nov 2026 23:49:12 +0000",
-    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4bb23a81-c77c-46d0-a3bc-f001ff4783d0/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4bb23a81-c77c-46d0-a3bc-f001ff4783d0&feed=hvWWWzRv&t=podcast&e=nx-s1-6040434&p=510289&d=2470&size=39525630",
-    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
-    "description": "Over the past decade, increasingly catastrophic wildfires have wrought unprecedented destruction and upended the basic math of the insurance industry. In some of the riskiest parts of the country, homeowners have seen spiking premiums or lost their coverage altogether.Today on the show, we travel to the forested foothills of Northern California ..."
   },
   {
     "id": "how-i-built-this-with-guy-raz-ep-1",
@@ -1235,91 +1235,91 @@
   {
     "id": "the-daily--nyt--ep-1",
     "show_name": "The Daily",
-    "episode_title": "The Killing of Jacky Liang and the Reckoning It Provoked",
-    "pub_date": "Thu, 17 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/3c5e8a14-1403-4804-a4e6-0011cd25e83a/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=3c5e8a14-1403-4804-a4e6-0011cd25e83a&feed=54nAGcIl",
+    "episode_title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+    "pub_date": "Fri, 18 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/51ee7af3-86db-4af0-b6bb-8e96fb4b83cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=51ee7af3-86db-4af0-b6bb-8e96fb4b83cd&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "The killing of Liang Jiecai, a 42-year-old Chinese immigrant who was known as Jacky, on the New York City subway last month touched off waves of anger, protest and finger-pointing.Emails were pouring in, asking us to cover what had happened and saying that we were missing an important story. So today, we talk to one of our listeners about her ve..."
+    "description": "Commerce Secretary Howard Lutnick testified on Thursday in the second high-profile Senate hearing prompted by the scandals surrounding Nvidia’s chief executive, Jensen Huang.Mr. Lutnick used the opportunity to deny responsibility for allowing chips to be smuggled into China and instead blamed his fellow Trump administration officials.Today, Magg..."
   },
   {
     "id": "the-daily--nyt--ep-2",
     "show_name": "The Daily",
-    "episode_title": "A New, Fragile Coalition Takes Power in Israel",
-    "pub_date": "Wed, 16 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl",
+    "episode_title": "The Killing of Jacky Liang and the Reckoning It Provoked",
+    "pub_date": "Thu, 17 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/3c5e8a14-1403-4804-a4e6-0011cd25e83a/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=3c5e8a14-1403-4804-a4e6-0011cd25e83a&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "After an election that ousted Israel’s longest-serving prime minister, Benjamin Netanyahu, a big question is whether his replacement, Gadi Eisenkot, can heal a divided country.Aaron Boxerman, a reporter covering Israel and Gaza for The New York Times, explains why Mr. Eisenkot’s government is so fragile, what challenges he faces and what Mr. Net..."
+    "description": "The killing of Liang Jiecai, a 42-year-old Chinese immigrant who was known as Jacky, on the New York City subway last month touched off waves of anger, protest and finger-pointing.Emails were pouring in, asking us to cover what had happened and saying that we were missing an important story. So today, we talk to one of our listeners about her ve..."
   },
   {
     "id": "the-daily--nyt--ep-3",
     "show_name": "The Daily",
-    "episode_title": "The Toll of E.P.A. Rollbacks in One Texas Town",
-    "pub_date": "Tue, 15 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=54nAGcIl",
+    "episode_title": "A New, Fragile Coalition Takes Power in Israel",
+    "pub_date": "Wed, 16 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "As part of a major push to deregulate many sectors of the federal government, the Trump administration has taken aim squarely at the Environmental Protection Agency. It has gutted environmental rules and put former industry lobbyists in charge of regulating companies they used to represent.Eric Lipton, an investigative reporter for The New York ..."
+    "description": "After an election that ousted Israel’s longest-serving prime minister, Benjamin Netanyahu, a big question is whether his replacement, Gadi Eisenkot, can heal a divided country.Aaron Boxerman, a reporter covering Israel and Gaza for The New York Times, explains why Mr. Eisenkot’s government is so fragile, what challenges he faces and what Mr. Net..."
   },
   {
     "id": "the-daily--nyt--ep-4",
     "show_name": "The Daily",
-    "episode_title": "How a Tiny Chip Became America’s Biggest Weapon",
-    "pub_date": "Mon, 14 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=54nAGcIl",
+    "episode_title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+    "pub_date": "Tue, 15 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom.Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so f..."
+    "description": "As part of a major push to deregulate many sectors of the federal government, the Trump administration has taken aim squarely at the Environmental Protection Agency. It has gutted environmental rules and put former industry lobbyists in charge of regulating companies they used to represent.Eric Lipton, an investigative reporter for The New York ..."
   },
   {
     "id": "the-daily--nyt--ep-5",
     "show_name": "The Daily",
-    "episode_title": "2026 Was the Year of …",
-    "pub_date": "Sun, 13 Dec 2026 11:00:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl",
+    "episode_title": "How a Tiny Chip Became America’s Biggest Weapon",
+    "pub_date": "Mon, 14 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ..."
+    "description": "At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom.Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so f..."
   },
   {
     "id": "the-daily--nyt--ep-6",
     "show_name": "The Daily",
-    "episode_title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
-    "pub_date": "Sat, 12 Dec 2026 11:00:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl",
+    "episode_title": "2026 Was the Year of …",
+    "pub_date": "Sun, 13 Dec 2026 11:00:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each episode will be ..."
+    "description": "As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ..."
   },
   {
     "id": "the-daily--nyt--ep-7",
     "show_name": "The Daily",
-    "episode_title": "A Supreme Court Showdown on Deportations",
-    "pub_date": "Fri, 11 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
+    "episode_title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+    "pub_date": "Sat, 12 Dec 2026 11:00:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from.Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the ju..."
+    "description": "The governor of Arkansas and Trump loyalist on what comes next for Republicans.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview\nFor more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each episode will be ..."
   },
   {
     "id": "the-daily--nyt--ep-8",
     "show_name": "The Daily",
-    "episode_title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
-    "pub_date": "Thu, 10 Dec 2026 10:50:27 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=54nAGcIl",
+    "episode_title": "A Supreme Court Showdown on Deportations",
+    "pub_date": "Fri, 11 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid.The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of ..."
+    "description": "This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from.Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the ju..."
   },
   {
     "id": "the-daily--nyt--ep-9",
     "show_name": "The Daily",
-    "episode_title": "Inside the Freakout Over Encryption",
-    "pub_date": "Wed, 9 Dec 2026 10:45:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690&feed=54nAGcIl",
+    "episode_title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
+    "pub_date": "Thu, 10 Dec 2026 10:50:27 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "In a set of coordinated warnings, America’s intelligence agencies and its major technology companies are sounding the alarm over the security of the encryption systems that protect money, messages and national security.Dustin Volz, a cybersecurity reporter for The New York Times, reveals what’s behind the freakout.Guest: Dustin Volz, who covers ..."
+    "description": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid.The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of ..."
   },
   {
     "id": "the-daily--nyt--ep-10",
     "show_name": "The Daily",
-    "episode_title": "The Secret Money Behind Trump’s D.C. Makeover",
-    "pub_date": "Tue, 8 Dec 2026 10:46:05 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/b94d6a8e-cc04-4b96-8482-22193ba5b6dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=b94d6a8e-cc04-4b96-8482-22193ba5b6dd&feed=54nAGcIl",
+    "episode_title": "Inside the Freakout Over Encryption",
+    "pub_date": "Wed, 9 Dec 2026 10:45:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "Ever since President Trump announced his plans to renovate so much of Washington, a major question has been who will pay for all of it.David A. Fahrenthold, an investigative reporter at The New York Times, recently figured out a big part of that answer. He explains where $300 million in funding came from and why it matters.Guest: David A. Fahren..."
+    "description": "In a set of coordinated warnings, America’s intelligence agencies and its major technology companies are sounding the alarm over the security of the encryption systems that protect money, messages and national security.Dustin Volz, a cybersecurity reporter for The New York Times, reveals what’s behind the freakout.Guest: Dustin Volz, who covers ..."
   }
 ]
