@@ -11,31 +11,31 @@ Description: The first images from NASA’s Nancy Grace Roman Space Telescope sh
 
 Experienc...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION9274941343.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: How Machine Learning Helps Build Moon Maps
 Published Date: Tue, 01 Dec 2026 14:30:00 -0000
 Description: NASA has collected a lot of data about the Moon over half a century of human and robotic exploration. As humanity returns to the Moon through the Artemis program, lunar scientists like NASA’s Mike Barker are turning to a cutting-edge new technology to sift through all that data – foundation models. In this episode, get to know NASA’s data scienc...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION7415729056.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: What Voyager Teaches Us From One Light-Day Away
 Published Date: Tue, 17 Nov 2026 14:22:00 -0000
 Description: Almost 50 years after launch, NASA’s Voyager mission is exploring space beyond the Sun’s protective bubble. No other human-made object has traveled that far. Now, Voyager 1 reaches a new milestone: it will be one light-day from Earth. Explore the distant shores of interstellar space with Jamie Rankin, the Voyager deputy project scientist. Jamie ...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION6710865215.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Encore: A Year In Mars Dune Alpha
 Published Date: Tue, 20 Oct 2026 13:40:00 -0000
 Description: To prepare for the day when humans travel to Mars, NASA is conducting a one-year experiment in a Mars simulation environment. So what’s it like to spend a year in CHAPEA, the Crew Health and Performance Exploration Analog? Travel through the airlock with voice recordings made by the four-person crew, including what it feels like—and smells like—...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION6420899881.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Encore: Welcome to the Dark Side
 Published Date: Tue, 22 Sep 2026 13:03:00 -0000
 Description: Normal matter—the kind that makes up our home planet and everything we can see—adds up to just five percent of the known universe. The other 95 percent is dark matter and dark energy. NASA’s Nancy Grace Roman Space Telescope will settle essential questions about this dark side, especially dark energy, one of the biggest mysteries in all of scien...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION8321387416.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Roman Series: Liftoff!
 Published Date: Sat, 05 Sep 2026 12:36:00 -0000
@@ -43,31 +43,31 @@ Description: NASA’s Nancy Grace Roman Space Telescope is in space, taking its 
 
 Learn more about the Nancy Grace Ro...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION8243891295.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Roman Series: Why NASA’s Roman Space Telescope Will Make Unexpected Discoveries
 Published Date: Thu, 27 Aug 2026 12:59:00 -0000
 Description: Take a deep dive into the science of NASA’s Nancy Grace Roman Space Telescope with Julie McEnery, Roman's senior project scientist. Learn why Roman’s survey data will be so detailed that they could cover a 4K screen the size of dozens of city blocks and why Julie says she doesn’t hope Roman changes our understanding of the universe—she knows it ...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION8660783502.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Roman Series: The Technology Inside NASA’s Newest Space Telescope
 Published Date: Tue, 25 Aug 2026 12:59:00 -0000
 Description: What makes NASA’s Nancy Grace Roman Space Telescope a powerful tool with an unprecedented wide view of the cosmos? NASA engineers who designed, built, and tested Roman pop the hood to explain the unique technology inside. Go inside the huge NASA clean room where Roman was built, and get an up-close look at the testing campaign that ensures Roman...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION5630499129.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Roman Series: Jupiters Around Other Suns
 Published Date: Tue, 18 Aug 2026 13:33:00 -0000
 Description: NASA’s Nancy Grace Roman Space Telescope is on a quest to discover planets outside our solar system. NASA scientists Bertrand Mennesson and Vanessa Bailey explain how Roman’s wide view will spot as many as 100,000 new exoplanets in a galactic census that will change how we understand planetary system formation. And we’ll learn about an experimen...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION1195969850.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 ----------------------------------------
 Episode Title: Roman Series: NASA’s New View of the Dark Universe
 Published Date: Tue, 11 Aug 2026 13:08:00 -0000
 Description: Meet NASA’s newest space telescope: Roman. With similar resolution to Hubble but a field of view 100 times larger, the Nancy Grace Roman Space Telescope will settle essential questions in astronomy. NASA scientists Josh Schlieder and Alina Kiessling explain how that wide view will help us understand dark energy, one of the most puzzling mysterie...
 Audio Stream URL: https://chrt.fm/track/477F33/traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION4133606527.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/3c25fbae-6a1b-11ef-b25e-33943a7bea28/image/40d679c7583b1f4010567b2d6bf1412e.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
 SHOW: Science Vs
@@ -201,6 +201,12 @@ Logo URL: https://static.libsyn.com/p/assets/0/2/6/2/0262ad5cfd2b3da4/astronomy_
 SHOW: Short Wave
 ========================================================================
 ----------------------------------------
+Episode Title: How to say goodbye (with science!)
+Published Date: Wed, 23 Dec 2026 08:00:00 +0000
+Description: At a time of year when many people are processing change and endings, the Short Wave team shares some news. (Don’t worry, we’ll still be in your feed four times a week!) To do it, Emily Kwong and showrunner Rebecca Ramirez enlist the help of psychologists and neuroscientists. They help us tackle a difficult task the best way we know how: with sc...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/41320aaf-133a-4e19-b1be-4b626e16ef2b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=41320aaf-133a-4e19-b1be-4b626e16ef2b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6071631&p=510351&d=715&size=11446693
+Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: Why NASA’s Roman telescope is a massive leap forward
 Published Date: Tue, 22 Dec 2026 08:00:00 +0000
 Description: 30 years ago, the Hubble space telescope changed the way astronomers saw and understood the universe. Today, the new Nancy Grace Roman Space Telescope will collect the equivalent of Hubble's 30-year archive in just a few weeks. We explore how it could discover exoplanets and even solve the mystery of dark energy.Interested in more space science ...
@@ -253,12 +259,6 @@ Episode Title: Trouble hearing in a crowd? You might have ‘hidden’ hearing l
 Published Date: Tue, 08 Dec 2026 08:00:00 +0000
 Description: Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headpho...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&feed=F0qJcgXZ&t=podcast&e=nx-s1-5958014&p=510351&d=789&size=12636205
-Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: Fluffy stars, space rainbows, and the origin of carbon
-Published Date: Mon, 07 Dec 2026 08:00:00 +0000
-Description: Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist Madeleine McKenzie takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary ...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/94d4c354-2596-49db-9ad6-da9be77e5ff0/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=94d4c354-2596-49db-9ad6-da9be77e5ff0&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050970&p=510351&d=926&size=14818368
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -571,6 +571,12 @@ Logo URL: https://static.libsyn.com/p/assets/b/6/9/3/b69392cf5ebfef30/CS_DC_iTun
 SHOW: Planet Money
 ========================================================================
 ----------------------------------------
+Episode Title: The Santa Suit (update)
+Published Date: Wed, 23 Dec 2026 08:00:00 +0000
+Description: This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all kinds of businesses. Yes, really. We did a show in 2015 about this case. Back then, tariffs were the forgotten distant cousin of the economy. The fight sound...
+Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712
+Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: Beware: the skincare sales trap
 Published Date: Sat, 19 Dec 2026 01:30:47 +0000
 Description: This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French name (Voupre! Pearl de Flore!), you may want to tell them to walk the other way, says NPR’s investigative team.NPR reporters Caley Fox Shannon and Monika Evs...
@@ -623,12 +629,6 @@ Episode Title: You Can Seize Everything (The U.S. is reviving pirate law)
 Published Date: Fri, 20 Nov 2026 22:00:00 +0000
 Description: The U.S. is working on bringing back the ancient maritime practice of prize law — which allowed for privateers, or more recently, navies, to seize enemy-linked ships, and quickly sell them off. Why? Well, the U.S. has been seizing lots of big boats — oil tankers linked to Iran and Venezuela — in what the Pentagon calls an effort to disrupt ‘illi...
 Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/d58dad88-3a45-458b-ab87-01448967415e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=d58dad88-3a45-458b-ab87-01448967415e&feed=hvWWWzRv&t=podcast&e=nx-s1-6049085&p=510289&d=1475&size=23613527
-Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: Two ways big bets on data centers might affect you (Two Indicators)
-Published Date: Wed, 18 Nov 2026 08:00:00 +0000
-Description: Your money might be fueling the AI boom … just as some AI data center bets are starting to look riskier. If you own stocks, that money is likely tied up in giant tech companies like Microsoft and Nvidia. And if your 401(k) has money invested in the US bond fund, you might be lending tech companies the money to build data centers. Today on the sh...
-Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/b19ce1fb-95ca-4339-9f74-93cd72d20032/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=b19ce1fb-95ca-4339-9f74-93cd72d20032&feed=hvWWWzRv&t=podcast&e=nx-s1-6044772&p=510289&d=1108&size=17739090
 Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -930,6 +930,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: A Beloved College Is Closing. It Won’t Be the Last.
+Published Date: Tue, 22 Dec 2026 10:51:50 +0000
+Description: In what has been described as an epidemic, dozens of colleges — from Massachusetts to Ohio to California — have shut down over the past two decades, and dozens more are at risk.Their closures have become a flashpoint in a heated debate over the value of higher education in America, and what that education should look like.Jessica Cheung, a senio...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/4489f546-389d-462a-8bfe-1eaf12efcdf6/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=4489f546-389d-462a-8bfe-1eaf12efcdf6&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: The Web of Influence Revealed in the Epstein Files
 Published Date: Mon, 21 Dec 2026 10:45:00 +0000
 Description: Warning: This episode contains mentions of suicide.Last week, President Trump vetoed a bill intended to force the release of more information from the Epstein files. Both chambers of Congress defied the president, overrode his veto and turned the bill into law. This has again put a spotlight on what’s in the documents related to the sex offender...
@@ -983,11 +989,4 @@ Episode Title: 2026 Was the Year of …
 Published Date: Sun, 13 Dec 2026 11:00:00 +0000
 Description: As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: Sarah Huckabee Sanders Says MAGA Isn’t Dead
-Published Date: Sat, 12 Dec 2026 11:00:00 +0000
-Description: The governor of Arkansas and Trump loyalist on what comes next for Republicans.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview
-For more information on today’s episode, visit nytimes.com/thedaily. Transcripts of each episode will be ...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
