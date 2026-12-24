@@ -393,6 +393,12 @@ Logo URL: https://static.libsyn.com/p/assets/1/d/9/4/1d946f34af4d1ee6/logo1.jpg
 SHOW: In Our Time
 ========================================================================
 ----------------------------------------
+Episode Title: Rare Earth Elements
+Published Date: Thu, 24 Dec 2026 09:45:00 +0000
+Description: The group of 17 metals that are vital to our modern world. At the end of the 18th century, a Swedish miner near the village of Ytterby uncovered an unusual rock. The rock contained a substance later known as Yttrium, the first of the ‘rare earth elements’ to be isolated. Rare Earth Elements have become the ‘spice’ of modern industry, and their p...
+Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ppttrr.mp3
+Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
+----------------------------------------
 Episode Title: Archive: Christina Rossetti
 Published Date: Mon, 21 Dec 2026 09:45:00 +0000
 Description: Best known for works such as ‘Goblin Market’ and for writing the words of the Christmas carol ‘In the Bleak Midwinter’, the poet Christina Rossetti (1830-1894) has influenced writers from Virginia Woolf (1882-1941) to Gerard Manley Hopkins (1844-1889).
@@ -449,12 +455,6 @@ Episode Title: Archive: Epic of Gilgamesh
 Published Date: Mon, 23 Nov 2026 09:45:00 +0000
 Description: In this archive episode, first released in November 2016, Melvyn Bragg and guests discuss The Epic of Gilgamesh."He who saw the Deep" are the first words of the standard version of Gilgamesh, which is often said to be the oldest surviving great work of literature, with origins in the third millennium BC, and it passed through thousands of years ...
 Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pj9dsn.mp3
-Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
-----------------------------------------
-Episode Title: Ishtar, the Mesopotamian goddess of love, sex and war
-Published Date: Thu, 19 Nov 2026 09:45:00 +0000
-Description: The Mesopotamian goddess Ishtar was transgressive and multifaceted – potentially to the point of paradox. As the goddess of love and sex, she was responsible for the fertility of life on earth. As the goddess of war, she was also incredibly bloodthirsty, vengeful, and violent. Known in Sumerian language as Inanna and Ishtar in Akkadian, this god...
-Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0phsnsv.mp3
 Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
 
 ========================================================================
@@ -635,6 +635,12 @@ Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543de
 SHOW: How I Built This with Guy Raz
 ========================================================================
 ----------------------------------------
+Episode Title: Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)
+Published Date: Thu, 24 Dec 2026 05:00:00 -0000
+Description: In 1979, James Dyson began working on a vacuum that wouldn’t need a bag. Over the next five years, he built and tested more than 5,000 versions in a shed behind his house. But even after he had a working design, the major manufacturers showed little interest in licensing it. Many wouldn’t return his calls. Eventually, James decided to manufactur...
+Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9151759401.mp3
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+----------------------------------------
 Episode Title: Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand
 Published Date: Mon, 21 Dec 2026 08:10:00 -0000
 Description: Elizabeth Stein brought homemade blueberry muffins to a triathlon, hoping to win clients for her nutrition practice. The muffins got far more attention than her counseling. So she turned them into a baking mix and in 2009, launched Purely Elizabeth from her New York apartment.
@@ -699,12 +705,6 @@ Description: Roth Martin was running a San Francisco design gallery when he and 
 
 Getting there took six years, $1 million of Roth's own mon...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9564565828.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-----------------------------------------
-Episode Title: Jensen Huang: The Personal Cost of Building NVIDIA (April 2026)
-Published Date: Thu, 19 Nov 2026 05:00:00 -0000
-Description: Given recent news about Jensen Huang, we're revisiting this unusually personal conversation with the Nvidia co-founder and former CEO. Recorded in April 2026, before the revelations that led to his resignation, the interview offers a fuller picture of Jensen: his family, the sacrifices he made during 33 years leading the company, his demanding l...
-Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8419655880.mp3
 Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
@@ -930,6 +930,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: Idealism, Capitalism and the Law Firm That Cut a Deal With Trump
+Published Date: Wed, 23 Dec 2026 10:45:00 +0000
+Description: When Democrats take back Congress next month and begin to investigate what they see as President Trump’s abuse of power over the past two years, one obvious target will be his relentless pursuit of revenge against institutions he disliked and the extraordinary deals many of them made to escape his wrath.Among the most momentous and influential o...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1fb4a85c-ca15-41ea-9902-e86a021afbf4/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1fb4a85c-ca15-41ea-9902-e86a021afbf4&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: A Beloved College Is Closing. It Won’t Be the Last.
 Published Date: Tue, 22 Dec 2026 10:51:50 +0000
 Description: In what has been described as an epidemic, dozens of colleges — from Massachusetts to Ohio to California — have shut down over the past two decades, and dozens more are at risk.Their closures have become a flashpoint in a heated debate over the value of higher education in America, and what that education should look like.Jessica Cheung, a senio...
@@ -983,10 +989,4 @@ Episode Title: How a Tiny Chip Became America’s Biggest Weapon
 Published Date: Mon, 14 Dec 2026 10:45:00 +0000
 Description: At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom.Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so f...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: 2026 Was the Year of …
-Published Date: Sun, 13 Dec 2026 11:00:00 +0000
-Description: As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived.On this episode, reporters and critics from every corner of the ...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
