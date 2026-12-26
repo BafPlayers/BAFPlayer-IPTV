@@ -785,6 +785,15 @@
   {
     "id": "npr-planet-money-ep-1",
     "show_name": "Planet Money",
+    "episode_title": "The most economic holiday movie (Classic)",
+    "pub_date": "Fri, 25 Dec 2026 21:00:00 +0000",
+    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
+    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+    "description": "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes. Hee-haw! Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It's A Wonderful Life' with some very Planet Money commentary celebrating that this just might be the most economic holiday movie of all time. Get ready for: C..."
+  },
+  {
+    "id": "npr-planet-money-ep-2",
+    "show_name": "Planet Money",
     "episode_title": "The Santa Suit (update)",
     "pub_date": "Wed, 23 Dec 2026 08:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
@@ -792,7 +801,7 @@
     "description": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all kinds of businesses. Yes, really. We did a show in 2015 about this case. Back then, tariffs were the forgotten distant cousin of the economy. The fight sound..."
   },
   {
-    "id": "npr-planet-money-ep-2",
+    "id": "npr-planet-money-ep-3",
     "show_name": "Planet Money",
     "episode_title": "Beware: the skincare sales trap",
     "pub_date": "Sat, 19 Dec 2026 01:30:47 +0000",
@@ -801,7 +810,7 @@
     "description": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French name (Voupre! Pearl de Flore!), you may want to tell them to walk the other way, says NPR’s investigative team.NPR reporters Caley Fox Shannon and Monika Evs..."
   },
   {
-    "id": "npr-planet-money-ep-3",
+    "id": "npr-planet-money-ep-4",
     "show_name": "Planet Money",
     "episode_title": "The rise of gift guides and the shop slop industrial complex",
     "pub_date": "Wed, 16 Dec 2026 08:00:00 +0000",
@@ -810,7 +819,7 @@
     "description": "‘Tis the season … of gift guides! Why are so many publications now spamming us with articles like “The 26 Best Gifts For Your Guinea Pig” or “18 Things For Your Uncle’s Brother’s Cousin’s Father?” The answer lies in the fine print. Many gift guides will tell you that they may earn a commission if you buy one of their recommended products. In fac..."
   },
   {
-    "id": "npr-planet-money-ep-4",
+    "id": "npr-planet-money-ep-5",
     "show_name": "Planet Money",
     "episode_title": "Beach houses are falling into the ocean. And you’re paying for it",
     "pub_date": "Sat, 12 Dec 2026 01:00:00 +0000",
@@ -819,7 +828,7 @@
     "description": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? On today’s show, NPR's Rebecca Hersher digs into the upside..."
   },
   {
-    "id": "npr-planet-money-ep-5",
+    "id": "npr-planet-money-ep-6",
     "show_name": "Planet Money",
     "episode_title": "The most important number in the economy is acting weird right now",
     "pub_date": "Wed, 09 Dec 2026 08:00:00 +0000",
@@ -828,7 +837,7 @@
     "description": "There is a number that rules our economic lives, and it’s been acting very weird this year. It’s called the 10-year Treasury rate, and it’s essentially the benchmark interest rate for long term borrowing. (Think mortgages, car loans, student loans.) In October, this number reached levels we hadn’t seen in two decades. And that’s big news. Becaus..."
   },
   {
-    "id": "npr-planet-money-ep-6",
+    "id": "npr-planet-money-ep-7",
     "show_name": "Planet Money",
     "episode_title": "How Warren Buffett actually got rich ",
     "pub_date": "Fri, 04 Dec 2026 22:35:02 +0000",
@@ -837,7 +846,7 @@
     "description": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shap..."
   },
   {
-    "id": "npr-planet-money-ep-7",
+    "id": "npr-planet-money-ep-8",
     "show_name": "Planet Money",
     "episode_title": "Remembering Warren Buffett’s big bet",
     "pub_date": "Wed, 02 Dec 2026 08:00:00 +0000",
@@ -846,7 +855,7 @@
     "description": "Warren Buffett has died. And at Planet Money, we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most b..."
   },
   {
-    "id": "npr-planet-money-ep-8",
+    "id": "npr-planet-money-ep-9",
     "show_name": "Planet Money",
     "episode_title": "The economics of podcasting and NPR+",
     "pub_date": "Fri, 27 Nov 2026 22:00:00 +0000",
@@ -855,22 +864,13 @@
     "description": "NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also e..."
   },
   {
-    "id": "npr-planet-money-ep-9",
+    "id": "npr-planet-money-ep-10",
     "show_name": "Planet Money",
     "episode_title": "How to steal a truckload of bourbon and not get caught",
     "pub_date": "Wed, 25 Nov 2026 08:00:00 +0000",
     "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/0b55b392-98fa-4963-9641-41942cc6d7f6/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=0b55b392-98fa-4963-9641-41942cc6d7f6&feed=hvWWWzRv&t=podcast&e=nx-s1-6053008&p=510289&d=1590&size=25451273",
     "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
     "description": "Half a million dollars worth of bourbon – gone. $102,000 worth of turkey. 3,000 pounds of seafood. $100 million worth of data center freight. The nerve center that enables trucks to move all our food and goods – is under attack. And we don’t just mean Bonnie and Clyde style. Today’s cargo thieves have gotten way more sophisticated. Today on the ..."
-  },
-  {
-    "id": "npr-planet-money-ep-10",
-    "show_name": "Planet Money",
-    "episode_title": "You Can Seize Everything (The U.S. is reviving pirate law)",
-    "pub_date": "Fri, 20 Nov 2026 22:00:00 +0000",
-    "stream_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/d58dad88-3a45-458b-ab87-01448967415e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=d58dad88-3a45-458b-ab87-01448967415e&feed=hvWWWzRv&t=podcast&e=nx-s1-6049085&p=510289&d=1475&size=23613527",
-    "logo_url": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
-    "description": "The U.S. is working on bringing back the ancient maritime practice of prize law — which allowed for privateers, or more recently, navies, to seize enemy-linked ships, and quickly sell them off. Why? Well, the U.S. has been seizing lots of big boats — oil tankers linked to Iran and Venezuela — in what the Pentagon calls an effort to disrupt ‘illi..."
   },
   {
     "id": "how-i-built-this-with-guy-raz-ep-1",
