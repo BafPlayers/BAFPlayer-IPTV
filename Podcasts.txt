@@ -930,6 +930,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]
+Published Date: Sat, 26 Dec 2026 11:00:00 +0000
+Description: As we wind down the year, we're sharing one of our favorites from 2026: David's conversation with Lena Dunham. This episode originally published on April 11, 2026. Since it aired, Dunham announced that her hit HBO series "Girls" would return for a five-episode run.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.c...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/6aabd359-9414-4cf7-9846-7de81c78ebc6/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=6aabd359-9414-4cf7-9846-7de81c78ebc6&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?
 Published Date: Thu, 24 Dec 2026 10:45:00 +0000
 Description: Over a year ago, a company called Colossal Biosciences claimed that it had achieved a first: genetically engineering the dire wolf — or at least something close to the prehistoric wolves that roamed the Earth about 13,000 years ago. It was a landmark moment in de-extinction, the effort to revive extinct species.Now, a New York Times investigatio...
@@ -983,10 +989,4 @@ Episode Title: A New, Fragile Coalition Takes Power in Israel
 Published Date: Wed, 16 Dec 2026 10:45:00 +0000
 Description: After an election that ousted Israel’s longest-serving prime minister, Benjamin Netanyahu, a big question is whether his replacement, Gadi Eisenkot, can heal a divided country.Aaron Boxerman, a reporter covering Israel and Gaza for The New York Times, explains why Mr. Eisenkot’s government is so fragile, what challenges he faces and what Mr. Net...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: The Toll of E.P.A. Rollbacks in One Texas Town
-Published Date: Tue, 15 Dec 2026 10:45:00 +0000
-Description: As part of a major push to deregulate many sectors of the federal government, the Trump administration has taken aim squarely at the Environmental Protection Agency. It has gutted environmental rules and put former industry lobbyists in charge of regulating companies they used to represent.Eric Lipton, an investigative reporter for The New York ...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
