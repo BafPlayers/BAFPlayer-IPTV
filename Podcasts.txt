@@ -201,6 +201,12 @@ Logo URL: https://static.libsyn.com/p/assets/0/2/6/2/0262ad5cfd2b3da4/astronomy_
 SHOW: Short Wave
 ========================================================================
 ----------------------------------------
+Episode Title: What happens to your body under anaesthesia?
+Published Date: Mon, 28 Dec 2026 08:00:00 +0000
+Description: We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all t...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4b5b9861-1080-4c4e-bae1-478a28240c89/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=4b5b9861-1080-4c4e-bae1-478a28240c89&feed=F0qJcgXZ&t=podcast&e=nx-s1-6089098&p=510351&d=838&size=13417787
+Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: AI toys: Why some experts are worried
 Published Date: Fri, 25 Dec 2026 08:00:00 +0000
 Description: Today on Short Wave, two stories that take us into the future. First, there's a slew of new AI companion toys on the market. We’ll hear why some experts warn parents to think twice before buying them for their kids. Plus, a story on meat grown from animal cells, but outside of the animal.  If you liked this episode, check out our episode on air ...
@@ -253,12 +259,6 @@ Episode Title: Two surprising ways your sleep changes your health
 Published Date: Fri, 11 Dec 2026 08:00:00 +0000
 Description: Most of us have heard that sleep is important. But it’s easy to let our sleep get derailed. Maybe we’re scrolling in bed, talking on the phone or dozing on the couch after dinner. Public health messaging about sleep has typically centered on how many hours a night you get. But new studies are increasingly shifting the focus toward sleep regulari...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8c5e6139-4723-4cbb-8a95-021dd1ce46df/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8c5e6139-4723-4cbb-8a95-021dd1ce46df&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069765&p=510351&d=496&size=7948792
-Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: The big problem with using AI in science
-Published Date: Wed, 09 Dec 2026 08:00:00 +0000
-Description: In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: protein folding, the Navier-Stokes problem, and most recently, the Riemann hypothesis. But we don’t always know how the neural networks got there… or whether they understand the pri...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1175fd24-4562-4cf9-a587-bd7f412b973b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1175fd24-4562-4cf9-a587-bd7f412b973b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6054167&p=510351&d=924&size=14789948
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -393,6 +393,12 @@ Logo URL: https://static.libsyn.com/p/assets/1/d/9/4/1d946f34af4d1ee6/logo1.jpg
 SHOW: In Our Time
 ========================================================================
 ----------------------------------------
+Episode Title: Archive: Silicon
+Published Date: Mon, 28 Dec 2026 09:45:00 +0000
+Description: Silicon is one of the most abundant elements in the earth’s crust. Its presence has a great impact on our atmosphere, and our technology. In this archive episode, first broadcast in March 2026, Misha Glenny and guests discuss the physics, biology and chemistry of the element silicon which is at the heart of some of the most useful and beautiful ...
+Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqlppm.mp3
+Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
+----------------------------------------
 Episode Title: Rare Earth Elements
 Published Date: Thu, 24 Dec 2026 09:45:00 +0000
 Description: The group of 17 metals that are vital to our modern world. At the end of the 18th century, a Swedish miner near the village of Ytterby uncovered an unusual rock. The rock contained a substance later known as Yttrium, the first of the ‘rare earth elements’ to be isolated. Rare Earth Elements have become the ‘spice’ of modern industry, and their p...
@@ -450,16 +456,16 @@ Published Date: Thu, 26 Nov 2026 09:45:00 +0000
 Description: Every day, billions of specialised cells work to protect your body from harm. From the common cold and infections to cuts and scrapes or cancerous cells, our bodies deal with a range of potential threats and risks as we move through the world. The immune system is a complex and carefully orchestrated network connecting organs, tissues, and billi...
 Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk09bm.mp3
 Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
-----------------------------------------
-Episode Title: Archive: Epic of Gilgamesh
-Published Date: Mon, 23 Nov 2026 09:45:00 +0000
-Description: In this archive episode, first released in November 2016, Melvyn Bragg and guests discuss The Epic of Gilgamesh."He who saw the Deep" are the first words of the standard version of Gilgamesh, which is often said to be the oldest surviving great work of literature, with origins in the third millennium BC, and it passed through thousands of years ...
-Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pj9dsn.mp3
-Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
 
 ========================================================================
 SHOW: Lore
 ========================================================================
+----------------------------------------
+Episode Title: Lore 322: Revisiting "A Stranger Among Us"
+Published Date: Mon, 28 Dec 2026 06:01:00 +0000
+Description: This week the Lore team takes a holiday break, but to keep you rooted in the darkness of the season we present to you a classic episode from 2015. Enjoy this reissue of Episode 24: A Stranger Among Us. Researched, written, and produced by Aaron Mahnke, with music by Chad Lawson. ————————— BUY EXHUMED TODAY: aaronmahnke.com/exhumed ————————— Lore...
+Audio Stream URL: https://pdst.fm/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/35/claritaspod.com/measure/traffic.libsyn.com/secure/lorepodcast/Lore322d.mp3?dest-id=259905
+Logo URL: https://static.libsyn.com/p/assets/6/0/8/9/6089c6a6a3b6312ce5bbc093207a2619/__lore-cover.jpg
 ----------------------------------------
 Episode Title: Legends 95: Sunk
 Published Date: Mon, 21 Dec 2026 06:01:00 +0000
@@ -513,12 +519,6 @@ Episode Title: Lore 319: Face Off
 Published Date: Mon, 16 Nov 2026 05:01:00 +0000
 Description: While much of folklore is invisible to the naked eye, there are a few traditions that put a face to those beliefs. And some of them can be downright terrifying. Narrated and produced by Aaron Mahnke, with writing by GennaRose Nethercott, research by Cassandra de Alba, and music by Chad Lawson. ————————— BUY EXHUMED TODAY: aaronmahnke.com/exhumed...
 Audio Stream URL: https://pdst.fm/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/35/claritaspod.com/measure/traffic.libsyn.com/secure/lorepodcast/Lore319d.mp3?dest-id=259905
-Logo URL: https://static.libsyn.com/p/assets/6/0/8/9/6089c6a6a3b6312ce5bbc093207a2619/__lore-cover.jpg
-----------------------------------------
-Episode Title: Legends 92: Last Call
-Published Date: Mon, 09 Nov 2026 05:01:00 +0000
-Description: The older the building, the longer the history inside. While that's a nice thought, there are some structures in England that give that rule a more sinister tone. Today's journey through the past will leave you feeling restless.  Narrated and produced by Aaron Mahnke, with writing by Molly Quinlan Artwick and research by Jamie Vargas. ————————— ...
-Audio Stream URL: https://pdst.fm/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/35/claritaspod.com/measure/traffic.libsyn.com/secure/lorepodcast/Legends-92d.mp3?dest-id=259905
 Logo URL: https://static.libsyn.com/p/assets/6/0/8/9/6089c6a6a3b6312ce5bbc093207a2619/__lore-cover.jpg
 
 ========================================================================
@@ -635,6 +635,14 @@ Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543de
 SHOW: How I Built This with Guy Raz
 ========================================================================
 ----------------------------------------
+Episode Title: Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand
+Published Date: Mon, 28 Dec 2026 08:10:00 -0000
+Description: In 1990, Beth Cross and her friend Pam Parker were young consultants working on a project for Reebok. Their job was to find sports that hadn't gotten the athletic-shoe treatment yet, and they came back with one nobody at Reebok had thought about: horseback riding. 
+
+Riding boots back then had stiff leather soles, no cushioning, and almost no sup...
+Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+----------------------------------------
 Episode Title: Dyson: James Dyson. The Inventor Who Bet Everything on a Better Vacuum (2018)
 Published Date: Thu, 24 Dec 2026 05:00:00 -0000
 Description: In 1979, James Dyson began working on a vacuum that wouldn’t need a bag. Over the next five years, he built and tested more than 5,000 versions in a shed behind his house. But even after he had a working design, the major manufacturers showed little interest in licensing it. Many wouldn’t return his calls. Eventually, James decided to manufactur...
@@ -697,14 +705,6 @@ Episode Title: Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an
 Published Date: Thu, 26 Nov 2026 05:00:00 -0000
 Description: While running an internet search business in the late 1990s, Jimmy Wales began exploring an ambitious idea: an encyclopedia built for the web. His first attempt relied on experts and moved painfully slowly. But in 2001, he launched Wikipedia, inviting volunteers to write, edit, and fact-check articles on virtually any subject. What began as a ra...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-----------------------------------------
-Episode Title: Rothy's: Roth Martin. The Art Dealer Who Built a $1B Shoe Brand from Plastic Bottles
-Published Date: Mon, 23 Nov 2026 08:10:00 -0000
-Description: Roth Martin was running a San Francisco design gallery when he and Stephen Hawthornthwaite decided to make a better women's shoe. Neither had worked in footwear. Their idea: a soft, comfortable flat that could do for shoes what technical fabrics (think: lululemon) had done for clothing.
-
-Getting there took six years, $1 million of Roth's own mon...
-Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9564565828.mp3
 Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
@@ -930,6 +930,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: Play This Episode
+Published Date: Sun, 27 Dec 2026 11:00:00 +0000
+Description: For the last Sunday of the year, we invited three Times games makers to join our host Rachel Abrams for an interactive episode filled with puzzles that you can play.Joining us today are Wyna Liu, the Connections editor, and Sam Ezersky, the Spelling Bee editor, from our Games team, along with Tracy Mumford, host of The Times’s daily podcast “The...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1f5aee9d-7dc2-407e-ba64-8b19726a2d51/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1f5aee9d-7dc2-407e-ba64-8b19726a2d51&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]
 Published Date: Sat, 26 Dec 2026 11:00:00 +0000
 Description: As we wind down the year, we're sharing one of our favorites from 2026: David's conversation with Lena Dunham. This episode originally published on April 11, 2026. Since it aired, Dunham announced that her hit HBO series "Girls" would return for a five-episode run.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.c...
@@ -983,10 +989,4 @@ Episode Title: The Killing of Jacky Liang and the Reckoning It Provoked
 Published Date: Thu, 17 Dec 2026 10:45:00 +0000
 Description: The killing of Liang Jiecai, a 42-year-old Chinese immigrant who was known as Jacky, on the New York City subway last month touched off waves of anger, protest and finger-pointing.Emails were pouring in, asking us to cover what had happened and saying that we were missing an important story. So today, we talk to one of our listeners about her ve...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/3c5e8a14-1403-4804-a4e6-0011cd25e83a/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=3c5e8a14-1403-4804-a4e6-0011cd25e83a&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: A New, Fragile Coalition Takes Power in Israel
-Published Date: Wed, 16 Dec 2026 10:45:00 +0000
-Description: After an election that ousted Israel’s longest-serving prime minister, Benjamin Netanyahu, a big question is whether his replacement, Gadi Eisenkot, can heal a divided country.Aaron Boxerman, a reporter covering Israel and Gaza for The New York Times, explains why Mr. Eisenkot’s government is so fragile, what challenges he faces and what Mr. Net...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
