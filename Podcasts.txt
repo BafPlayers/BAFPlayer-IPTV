@@ -213,9 +213,9 @@ Description: We bring you two new findings all the way from space. One includes 
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/ededd902-5a18-4fd4-bd0c-e0040af8af1c/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=ededd902-5a18-4fd4-bd0c-e0040af8af1c&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088101&p=510351&d=552&size=8846151
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 ----------------------------------------
-Episode Title: What happens to your body under anaesthesia?
+Episode Title: What happens to your body under anesthesia?
 Published Date: Mon, 28 Dec 2026 08:00:00 +0000
-Description: We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all t...
+Description: We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anesthetics and tells us what’s really going on in your body when all thi...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4b5b9861-1080-4c4e-bae1-478a28240c89/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=4b5b9861-1080-4c4e-bae1-478a28240c89&feed=F0qJcgXZ&t=podcast&e=nx-s1-6089098&p=510351&d=838&size=13417787
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 ----------------------------------------
@@ -393,6 +393,12 @@ Logo URL: https://static.libsyn.com/p/assets/1/d/9/4/1d946f34af4d1ee6/logo1.jpg
 SHOW: In Our Time
 ========================================================================
 ----------------------------------------
+Episode Title: Dracula
+Published Date: Thu, 31 Dec 2026 09:45:00 +0000
+Description: Bram Stoker’s Dracula is one of the most famous Gothic horror novels written; a chilling tale of a vampire whose arrival in Victorian England threatens to unleash an ancient evil.The plot is revealed through a series of diaries, letters and newspaper reports, following the young solicitor Jonathan Harker as he travels to Transylvania to meet the...
+Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pr20s6.mp3
+Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
+----------------------------------------
 Episode Title: Archive: Silicon
 Published Date: Mon, 28 Dec 2026 09:45:00 +0000
 Description: Silicon is one of the most abundant elements in the earth’s crust. Its presence has a great impact on our atmosphere, and our technology. In this archive episode, first broadcast in March 2026, Misha Glenny and guests discuss the physics, biology and chemistry of the element silicon which is at the heart of some of the most useful and beautiful ...
@@ -450,16 +456,16 @@ Published Date: Mon, 30 Nov 2026 09:45:00 +0000
 Description: Every organism alive today consists of one or more cells: a single human body contains up to a hundred trillion of them. In this archive episode, first released in September 2012, Melvyn Bragg and guests discuss the origins and structure of the cell, which was first observed in 1665 by the English polymath Robert Hooke (1635-1703). The first lif...
 Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pkv1z5.mp3
 Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
-----------------------------------------
-Episode Title: Immune cells
-Published Date: Thu, 26 Nov 2026 09:45:00 +0000
-Description: Every day, billions of specialised cells work to protect your body from harm. From the common cold and infections to cuts and scrapes or cancerous cells, our bodies deal with a range of potential threats and risks as we move through the world. The immune system is a complex and carefully orchestrated network connecting organs, tissues, and billi...
-Audio Stream URL: http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk09bm.mp3
-Logo URL: http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg
 
 ========================================================================
 SHOW: Lore
 ========================================================================
+----------------------------------------
+Episode Title: Deeper Lore: 322 (58, 115, & 144)
+Published Date: Thu, 31 Dec 2026 06:01:00 +0000
+Description: Go deeper into the subject matter of our most recent episode (322: Revisiting "A Stranger Among Us") with these three recommendations from further back in the Lore catalog:  Episode 58: LorePodcast.com/episodes/58 Episode 115: LorePodcast.com/episodes/115 Episode 144: LorePodcast.com/episodes/144  ———————— Lore Resources:   Episode Music: lorepo...
+Audio Stream URL: https://pdst.fm/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/35/claritaspod.com/measure/traffic.libsyn.com/secure/lorepodcast/Lore-deeper-322.mp3?dest-id=259905
+Logo URL: https://static.libsyn.com/p/assets/6/0/8/9/6089c6a6a3b6312ce5bbc093207a2619/__lore-cover.jpg
 ----------------------------------------
 Episode Title: Lore 322: Revisiting "A Stranger Among Us"
 Published Date: Mon, 28 Dec 2026 06:01:00 +0000
@@ -513,12 +519,6 @@ Episode Title: Deeper Lore: 319 (128, 151, & 196)
 Published Date: Thu, 19 Nov 2026 06:01:00 +0000
 Description: Go deeper into the subject matter of our most recent episode (319: Face Off) with these three recommendations from further back in the Lore catalog:  Episode 128: LorePodcast.com/episodes/128 Episode 151: LorePodcast.com/episodes/151 Episode 196: LorePodcast.com/episodes/196  ———————— Lore Resources:   Episode Music: lorepodcast.com/music  Episo...
 Audio Stream URL: https://pdst.fm/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/35/claritaspod.com/measure/traffic.libsyn.com/secure/lorepodcast/Lore-deeper-319.mp3?dest-id=259905
-Logo URL: https://static.libsyn.com/p/assets/6/0/8/9/6089c6a6a3b6312ce5bbc093207a2619/__lore-cover.jpg
-----------------------------------------
-Episode Title: Lore 319: Face Off
-Published Date: Mon, 16 Nov 2026 05:01:00 +0000
-Description: While much of folklore is invisible to the naked eye, there are a few traditions that put a face to those beliefs. And some of them can be downright terrifying. Narrated and produced by Aaron Mahnke, with writing by GennaRose Nethercott, research by Cassandra de Alba, and music by Chad Lawson. ————————— BUY EXHUMED TODAY: aaronmahnke.com/exhumed...
-Audio Stream URL: https://pdst.fm/e/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/mgln.ai/e/35/claritaspod.com/measure/traffic.libsyn.com/secure/lorepodcast/Lore319d.mp3?dest-id=259905
 Logo URL: https://static.libsyn.com/p/assets/6/0/8/9/6089c6a6a3b6312ce5bbc093207a2619/__lore-cover.jpg
 
 ========================================================================
@@ -635,6 +635,12 @@ Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543de
 SHOW: How I Built This with Guy Raz
 ========================================================================
 ----------------------------------------
+Episode Title: Cotopaxi: Davis Smith. Two Llamas and a Brand Built to Give Back (2020)
+Published Date: Thu, 31 Dec 2026 08:10:00 -0000
+Description: By his mid-thirties, Davis Smith had co-founded two businesses with his cousin: an online pool-table retailer that became a success, and a baby-products company in Brazil that ended painfully for Davis. He returned to the United States questioning whether he could build a business without his longtime partner. In 2014, he launched Cotopaxi, an o...
+Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6352047438.mp3
+Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
+----------------------------------------
 Episode Title: Ariat: Beth Cross. The Consulting Assignment that Launched the World's Biggest Equestrian Brand
 Published Date: Mon, 28 Dec 2026 08:10:00 -0000
 Description: In 1990, Beth Cross and her friend Pam Parker were young consultants working on a project for Reebok. Their job was to find sports that hadn't gotten the athletic-shoe treatment yet, and they came back with one nobody at Reebok had thought about: horseback riding. 
@@ -699,12 +705,6 @@ Description: Adam Goldberg had never worked in food when he started baking bagel
 
 But the business nearly disappeared when regulators gave Adam 30 day...
 Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6932455514.mp3
-Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
-----------------------------------------
-Episode Title: Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)
-Published Date: Thu, 26 Nov 2026 05:00:00 -0000
-Description: While running an internet search business in the late 1990s, Jimmy Wales began exploring an ambitious idea: an encyclopedia built for the web. His first attempt relied on experts and moved painfully slowly. But in 2001, he launched Wikipedia, inviting volunteers to write, edit, and fact-check articles on virtually any subject. What began as a ra...
-Audio Stream URL: https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3
 Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress
 
 ========================================================================
@@ -930,6 +930,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)
+Published Date: Wed, 30 Dec 2026 11:00:00 +0000
+Description: This week, “The Daily” is revisiting some of our favorite Sunday episodes of the year.Jesse and Emily Cole created the Savannah Bananas with a simple mission in mind: to make baseball as entertaining as possible. They introduced some innovations to America’s pastime, including twerking umpires, stilt-walking pitchers and TikTok-ready choreograph...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/0afc5d8d-4af7-4a83-aa17-0825712da360/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=0afc5d8d-4af7-4a83-aa17-0825712da360&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: The U.S. Attack on Cuba
 Published Date: Tue, 29 Dec 2026 10:45:00 +0000
 Description: President Trump announced on Monday that American forces had launched a strike on Cuba. It was a dramatic escalation of Mr. Trump’s pressure campaign to bring down the Cuban government. The news was met with celebrations by Cubans in Miami and protests in Havana.Eric Schmitt, a national security correspondent for The New York Times, explains why...
@@ -982,11 +988,4 @@ Episode Title: This List Will Make Your Life Better in 2027
 Published Date: Sun, 20 Dec 2026 11:00:00 +0000
 Description: This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List, a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good.Kirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.”On today’s episode of “The S...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: Andrew Garfield Feels It All. Including in This Interview.
-Published Date: Sat, 19 Dec 2026 11:00:00 +0000
-Description: The actor, who plays Sam Altman in his latest movie, is flooded with gratitude, disgusted and overwhelmed.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.com/@TheInterviewPodcastFor transcripts and more, visit: nytimes.com/theinterview
-For more information on today’s episode, visit nytimes.com/thedaily. Transcrip...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bf54f59a-d80f-465a-88ca-474a8dd1e040/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bf54f59a-d80f-465a-88ca-474a8dd1e040&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
