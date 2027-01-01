@@ -201,6 +201,12 @@ Logo URL: https://static.libsyn.com/p/assets/0/2/6/2/0262ad5cfd2b3da4/astronomy_
 SHOW: Short Wave
 ========================================================================
 ----------------------------------------
+Episode Title: Why big numbers break our brains
+Published Date: Fri, 01 Jan 2027 08:00:00 +0000
+Description: Happy New Year, Short Wavers! A standard year is 365 days, 8,760 hours, or 525,600 minutes… and in honor of THIS year, 2027, we’re wrapping our heads around big numbers. This episode originally aired in 2024, when educational neuroscientist Elizabeth Toomarian chatted with us about why our brains are so bad at comprehending large quantities – li...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/e8d674de-897e-47d5-9966-b7d99eaf6e63/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=e8d674de-897e-47d5-9966-b7d99eaf6e63&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088129&p=510351&d=691&size=11060916
+Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: What if time was just an illusion?
 Published Date: Wed, 30 Dec 2026 08:00:00 +0000
 Description: Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart.Time ticks by differently at sea level than it does on a mountaintop. The universe's expansion slows the passing of time. There are periods of the universe's existence where time gets twisted beyond recognition."And some scient...
@@ -253,12 +259,6 @@ Episode Title: 2027 science to watch, plus 2026's biggest stories
 Published Date: Wed, 16 Dec 2026 08:00:00 +0000
 Description: What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang, Nat...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520
-Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: They tried psychedelics. The complications lingered
-Published Date: Tue, 15 Dec 2026 08:00:00 +0000
-Description: Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the ...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777
 Logo URL: https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
@@ -711,6 +711,18 @@ Logo URL: https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9b
 SHOW: TED Radio Hour
 ========================================================================
 ----------------------------------------
+Episode Title: What it takes to actually regulate your nervous system
+Published Date: Fri, 01 Jan 2027 08:00:00 +0000
+Description: Surviving the holidays and mapping out the next year is stressful. Let’s take a beat to tone down our frayed nerves before we turn to our 2027 goals. This hour, ideas on what it takes to regulate the nervous system so we can set ourselves up for success this New Year. Plus, Manoush Zomorodi welcomes the new TED Radio Hour hosts, Dan Harris and E...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/6ee71433-7e0d-4fda-b2bb-942bc2182ad4/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=6ee71433-7e0d-4fda-b2bb-942bc2182ad4&feed=gGUt_fS1&t=podcast&e=nx-s1-6090347&p=510298&d=2940&size=47047620
+Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
+----------------------------------------
+Episode Title: Introducing TED Radio Hour’s new hosts
+Published Date: Thu, 31 Dec 2026 17:00:00 +0000
+Description: TED Radio Hour investigates the biggest questions of our time with the help of the world’s greatest thinkers. Each week, co-hosts Dan Harris and Emily Kwong take on ideas with openness and curiosity, exploring everything from the science of anxiety to the wonders of the universe to how to stay sane in an age of constant noise.See pcm.adswizz.com...
+Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/ondemand.npr.org/anon.npr-mp3/npr/ted/2026/12/20261230_ted_meet_ted_radio_hour_s_new_hosts__trailer.mp3?t=podcast&e=nx-s1-6095499&p=510298&d=50&size=806706
+Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: Tracking what your body needs
 Published Date: Fri, 25 Dec 2026 08:00:00 +0000
 Description: Our bodies are always sending signals... but are we listening? This hour, TED speakers explore new ways to track and understand our health — from cutting-edge technology to simple, everyday habits. Guests include exercise physiologist Keith Diaz, genomicist Michael Snyder and writer Lizzie Braicks-Rinker. Original broadcast date: July 10, 2026Su...
@@ -758,22 +770,17 @@ Published Date: Fri, 06 Nov 2026 08:00:00 +0000
 Description: How do you find the courage to leave the world you know and make your way to a completely different reality? This episode, TED speakers share ideas about escape and renewal.Guests include author Pico Iyer, NXIVM whistleblower Sarah Edmondson, captain and navigator Lehua Kamalu and TV producer and screenwriter Shonda Rhimes.Original broadcast dat...
 Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/9cb070f4-7480-48ec-b995-ebce220b0ae4/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=9cb070f4-7480-48ec-b995-ebce220b0ae4&feed=gGUt_fS1&t=podcast&e=nx-s1-6030663&p=510298&d=2979&size=47673305
 Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: Can curiosity save the wild?
-Published Date: Fri, 30 Oct 2026 07:00:00 +0000
-Description: How do we inspire people to care about wild animals without disrupting their lives? This hour, two surprising approaches to getting to know wildlife — and rethinking what it means to protect it.Guests include conservationist Maya Higa and computational linguist Jeffery Reed.Support public media with NPR+ and enjoy perks for over 25 podcasts like...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/6f98e092-7327-4f5a-8923-711abecd27a5/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=6f98e092-7327-4f5a-8923-711abecd27a5&feed=gGUt_fS1&t=podcast&e=nx-s1-6020932&p=510298&d=2979&size=47668706
-Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: How we experience time
-Published Date: Fri, 23 Oct 2026 07:00:00 +0000
-Description: Why does one hour drag by, but a year can pass in a flash? And how does our relationship with time influence our behavior? This hour, TED speakers share ideas on making the most of the time we have. Guests include artist Katie Paterson, cognitive neuroscientist Irena Arslanova,  the late music director Robert Franz and the late psychologist Phil...
-Audio Stream URL: https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/8849e173-e608-4e2e-9514-16275040d7b7/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=8849e173-e608-4e2e-9514-16275040d7b7&feed=gGUt_fS1&t=podcast&e=nx-s1-6010864&p=510298&d=2981&size=47698799
-Logo URL: https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
 SHOW: Lex Fridman Podcast
 ========================================================================
+----------------------------------------
+Episode Title: #508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy
+Published Date: Thu, 31 Dec 2026 23:31:18 +0000
+Description: Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.
+Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep...
+Audio Stream URL: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3
+Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
 ----------------------------------------
 Episode Title: #507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming
 Published Date: Sun, 20 Dec 2026 22:41:25 +0000
@@ -853,14 +860,6 @@ CONTACT LEX:
 Feedback – give feedback to L...
 Audio Stream URL: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_gary_gallagher.mp3
 Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
-----------------------------------------
-Episode Title: #498 – Anthony Kaldellis: Roman Empire, Byzantine Empire, Rise & Fall of Empires
-Published Date: Tue, 30 Jun 2026 21:33:40 +0000
-Description: Anthony Kaldellis is a historian of the Roman Empire and author of “The New Roman Empire”, a comprehensive history of the Byzantine Empire (Eastern Roman Empire).
-Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep498-sc
-See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, et...
-Audio Stream URL: https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_anthony_kaldellis.mp3
-Logo URL: https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg
 
 ========================================================================
 SHOW: The Tim Ferriss Show
@@ -930,6 +929,12 @@ Logo URL: https://content.production.cdn.art19.com/images/69/10/10/fb/691010fb-6
 SHOW: The Daily
 ========================================================================
 ----------------------------------------
+Episode Title: How a 1,000-Year-Old Tapestry Took London by Storm (Encore)
+Published Date: Thu, 31 Dec 2026 11:00:00 +0000
+Description: This week, “The Daily” is revisiting some of our favorite Sunday episodes of the year.For the first time in centuries, the Bayeux Tapestry — a nearly 1,000-year-old piece of embroidery that depicts the invasion of England by William the Conqueror in 1066 — is on display in Britain.It was long said by art experts to be too fragile to move. But in...
+Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/20a4a5d2-3a2b-4aab-89ee-ea481e83f9bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=20a4a5d2-3a2b-4aab-89ee-ea481e83f9bd&feed=54nAGcIl
+Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
+----------------------------------------
 Episode Title: Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)
 Published Date: Wed, 30 Dec 2026 11:00:00 +0000
 Description: This week, “The Daily” is revisiting some of our favorite Sunday episodes of the year.Jesse and Emily Cole created the Savannah Bananas with a simple mission in mind: to make baseball as entertaining as possible. They introduced some innovations to America’s pastime, including twerking umpires, stilt-walking pitchers and TikTok-ready choreograph...
@@ -982,10 +987,4 @@ Episode Title: The Web of Influence Revealed in the Epstein Files
 Published Date: Mon, 21 Dec 2026 10:45:00 +0000
 Description: Warning: This episode contains mentions of suicide.Last week, President Trump vetoed a bill intended to force the release of more information from the Epstein files. Both chambers of Congress defied the president, overrode his veto and turned the bill into law. This has again put a spotlight on what’s in the documents related to the sex offender...
 Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e&feed=54nAGcIl
-Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed
-----------------------------------------
-Episode Title: This List Will Make Your Life Better in 2027
-Published Date: Sun, 20 Dec 2026 11:00:00 +0000
-Description: This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List, a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good.Kirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.”On today’s episode of “The S...
-Audio Stream URL: https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=54nAGcIl
 Logo URL: https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed

@@ -272,6 +272,15 @@
   {
     "id": "npr-short-wave--science--ep-1",
     "show_name": "Short Wave",
+    "episode_title": "Why big numbers break our brains",
+    "pub_date": "Fri, 01 Jan 2027 08:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/e8d674de-897e-47d5-9966-b7d99eaf6e63/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=e8d674de-897e-47d5-9966-b7d99eaf6e63&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088129&p=510351&d=691&size=11060916",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+    "description": "Happy New Year, Short Wavers! A standard year is 365 days, 8,760 hours, or 525,600 minutes… and in honor of THIS year, 2027, we’re wrapping our heads around big numbers. This episode originally aired in 2024, when educational neuroscientist Elizabeth Toomarian chatted with us about why our brains are so bad at comprehending large quantities – li..."
+  },
+  {
+    "id": "npr-short-wave--science--ep-2",
+    "show_name": "Short Wave",
     "episode_title": "What if time was just an illusion?",
     "pub_date": "Wed, 30 Dec 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/3259b83d-297b-4a10-a7e3-32642f3dfa8e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=3259b83d-297b-4a10-a7e3-32642f3dfa8e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6094507&p=510351&d=823&size=13178320",
@@ -279,7 +288,7 @@
     "description": "Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart.Time ticks by differently at sea level than it does on a mountaintop. The universe's expansion slows the passing of time. There are periods of the universe's existence where time gets twisted beyond recognition.\"And some scient..."
   },
   {
-    "id": "npr-short-wave--science--ep-2",
+    "id": "npr-short-wave--science--ep-3",
     "show_name": "Short Wave",
     "episode_title": "AI looked for Planet Nine: Here’s what it found",
     "pub_date": "Tue, 29 Dec 2026 08:00:00 +0000",
@@ -288,7 +297,7 @@
     "description": "We bring you two new findings all the way from space. One includes space particles traveling through you RIGHT. NOW. And how they might be able to help scientists measure soil moisture on Earth. Also: the quest for the hypothetical ninth planet in our solar system. How scientists are using AI to search for it, and what else they’re finding along..."
   },
   {
-    "id": "npr-short-wave--science--ep-3",
+    "id": "npr-short-wave--science--ep-4",
     "show_name": "Short Wave",
     "episode_title": "What happens to your body under anesthesia?",
     "pub_date": "Mon, 28 Dec 2026 08:00:00 +0000",
@@ -297,7 +306,7 @@
     "description": "We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anesthetics and tells us what’s really going on in your body when all thi..."
   },
   {
-    "id": "npr-short-wave--science--ep-4",
+    "id": "npr-short-wave--science--ep-5",
     "show_name": "Short Wave",
     "episode_title": "AI toys: Why some experts are worried",
     "pub_date": "Fri, 25 Dec 2026 08:00:00 +0000",
@@ -306,7 +315,7 @@
     "description": "Today on Short Wave, two stories that take us into the future. First, there's a slew of new AI companion toys on the market. We’ll hear why some experts warn parents to think twice before buying them for their kids. Plus, a story on meat grown from animal cells, but outside of the animal.  If you liked this episode, check out our episode on air ..."
   },
   {
-    "id": "npr-short-wave--science--ep-5",
+    "id": "npr-short-wave--science--ep-6",
     "show_name": "Short Wave",
     "episode_title": "How to say goodbye (with science!)",
     "pub_date": "Wed, 23 Dec 2026 08:00:00 +0000",
@@ -315,7 +324,7 @@
     "description": "At a time of year when many people are processing change and endings, the Short Wave team shares some news. (Don’t worry, we’ll still be in your feed four times a week!) To do it, Emily Kwong and showrunner Rebecca Ramirez enlist the help of psychologists and neuroscientists. They help us tackle a difficult task the best way we know how: with sc..."
   },
   {
-    "id": "npr-short-wave--science--ep-6",
+    "id": "npr-short-wave--science--ep-7",
     "show_name": "Short Wave",
     "episode_title": "Why NASA’s Roman telescope is a massive leap forward",
     "pub_date": "Tue, 22 Dec 2026 08:00:00 +0000",
@@ -324,7 +333,7 @@
     "description": "30 years ago, the Hubble space telescope changed the way astronomers saw and understood the universe. Today, the new Nancy Grace Roman Space Telescope will collect the equivalent of Hubble's 30-year archive in just a few weeks. We explore how it could discover exoplanets and even solve the mystery of dark energy.Interested in more space science ..."
   },
   {
-    "id": "npr-short-wave--science--ep-7",
+    "id": "npr-short-wave--science--ep-8",
     "show_name": "Short Wave",
     "episode_title": "We need carbon for life on earth. Do aliens need it too?",
     "pub_date": "Mon, 21 Dec 2026 08:00:00 +0000",
@@ -333,7 +342,7 @@
     "description": "How does the chemistry of life on earth influence how scientists look for signs of life on other planets? That’s the question we’re tackling in this final episode of our series on carbon, taped during Short Wave’s live event with Carnegie Science. Astrobiologist and planetary scientist Mike Wong walks us through carbon-based life forms – and whe..."
   },
   {
-    "id": "npr-short-wave--science--ep-8",
+    "id": "npr-short-wave--science--ep-9",
     "show_name": "Short Wave",
     "episode_title": "How realistic is Dune? Scientists weigh in",
     "pub_date": "Fri, 18 Dec 2026 08:00:00 +0000",
@@ -342,22 +351,13 @@
     "description": "Dune: Part Three is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us throug..."
   },
   {
-    "id": "npr-short-wave--science--ep-9",
+    "id": "npr-short-wave--science--ep-10",
     "show_name": "Short Wave",
     "episode_title": "2027 science to watch, plus 2026's biggest stories",
     "pub_date": "Wed, 16 Dec 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520",
     "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
     "description": "What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang, Nat..."
-  },
-  {
-    "id": "npr-short-wave--science--ep-10",
-    "show_name": "Short Wave",
-    "episode_title": "They tried psychedelics. The complications lingered",
-    "pub_date": "Tue, 15 Dec 2026 08:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
-    "description": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the ..."
   },
   {
     "id": "the-history-of-rome-ep-1",
@@ -965,6 +965,24 @@
   {
     "id": "ted-radio-hour-ep-1",
     "show_name": "TED Radio Hour",
+    "episode_title": "What it takes to actually regulate your nervous system",
+    "pub_date": "Fri, 01 Jan 2027 08:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/6ee71433-7e0d-4fda-b2bb-942bc2182ad4/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=6ee71433-7e0d-4fda-b2bb-942bc2182ad4&feed=gGUt_fS1&t=podcast&e=nx-s1-6090347&p=510298&d=2940&size=47047620",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
+    "description": "Surviving the holidays and mapping out the next year is stressful. Let’s take a beat to tone down our frayed nerves before we turn to our 2027 goals. This hour, ideas on what it takes to regulate the nervous system so we can set ourselves up for success this New Year. Plus, Manoush Zomorodi welcomes the new TED Radio Hour hosts, Dan Harris and E..."
+  },
+  {
+    "id": "ted-radio-hour-ep-2",
+    "show_name": "TED Radio Hour",
+    "episode_title": "Introducing TED Radio Hour’s new hosts",
+    "pub_date": "Thu, 31 Dec 2026 17:00:00 +0000",
+    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/ondemand.npr.org/anon.npr-mp3/npr/ted/2026/12/20261230_ted_meet_ted_radio_hour_s_new_hosts__trailer.mp3?t=podcast&e=nx-s1-6095499&p=510298&d=50&size=806706",
+    "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
+    "description": "TED Radio Hour investigates the biggest questions of our time with the help of the world’s greatest thinkers. Each week, co-hosts Dan Harris and Emily Kwong take on ideas with openness and curiosity, exploring everything from the science of anxiety to the wonders of the universe to how to stay sane in an age of constant noise.See pcm.adswizz.com..."
+  },
+  {
+    "id": "ted-radio-hour-ep-3",
+    "show_name": "TED Radio Hour",
     "episode_title": "Tracking what your body needs",
     "pub_date": "Fri, 25 Dec 2026 08:00:00 +0000",
     "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/59282bb6-e999-4506-b2fb-aea07752c929/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=59282bb6-e999-4506-b2fb-aea07752c929&feed=gGUt_fS1&t=podcast&e=nx-s1-6085476&p=510298&d=2977&size=47645719",
@@ -972,7 +990,7 @@
     "description": "Our bodies are always sending signals... but are we listening? This hour, TED speakers explore new ways to track and understand our health — from cutting-edge technology to simple, everyday habits. Guests include exercise physiologist Keith Diaz, genomicist Michael Snyder and writer Lizzie Braicks-Rinker. Original broadcast date: July 10, 2026Su..."
   },
   {
-    "id": "ted-radio-hour-ep-2",
+    "id": "ted-radio-hour-ep-4",
     "show_name": "TED Radio Hour",
     "episode_title": "What if AI goes right?",
     "pub_date": "Fri, 18 Dec 2026 08:00:00 +0000",
@@ -981,7 +999,7 @@
     "description": "Even if AI delivers on its most utopian promises, where does that leave us? Tech entrepreneur Scott Phoenix argues that humanity faces an extraordinary choice about its own evolution. Plus, as she wraps up her time as host, Manoush Zomorodi shares a personal manifesto for living in the age of AI. Support public media with NPR+ and enjoy perks fo..."
   },
   {
-    "id": "ted-radio-hour-ep-3",
+    "id": "ted-radio-hour-ep-5",
     "show_name": "TED Radio Hour",
     "episode_title": "What risks are worth taking?",
     "pub_date": "Fri, 11 Dec 2026 08:00:00 +0000",
@@ -990,7 +1008,7 @@
     "description": "How do we make decisions about our professional lives when the future of work is so uncertain? This hour, TED speakers rethink ambition, risk and what makes work worthwhile. Guests include leadership advisor Molly Graham, author Oliver Burkeman and behavioral scientist Ayelet Fishbach.Support public media with NPR+ and enjoy perks for over 25 po..."
   },
   {
-    "id": "ted-radio-hour-ep-4",
+    "id": "ted-radio-hour-ep-6",
     "show_name": "TED Radio Hour",
     "episode_title": "How to feel alive in an exhausting world",
     "pub_date": "Fri, 04 Dec 2026 08:00:00 +0000",
@@ -999,7 +1017,7 @@
     "description": "Why do some of us feel so tired, while others seem to have endless energy? This hour, host Manoush Zomorodi explores what science is revealing about stress, breathing, cellular energy and the body.Guests include mitochondrial psychobiologist Martin Picard and science journalist James Nestor.Original broadcast date: May 15, 2026Support public med..."
   },
   {
-    "id": "ted-radio-hour-ep-5",
+    "id": "ted-radio-hour-ep-7",
     "show_name": "TED Radio Hour",
     "episode_title": "What makes a relationship last?",
     "pub_date": "Fri, 27 Nov 2026 08:00:00 +0000",
@@ -1008,7 +1026,7 @@
     "description": "What makes some relationships thrive while others fizzle? And how do we decide which relationships are worth prioritizing? This hour, TED speakers explain what's behind lasting connections.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Priva..."
   },
   {
-    "id": "ted-radio-hour-ep-6",
+    "id": "ted-radio-hour-ep-8",
     "show_name": "TED Radio Hour",
     "episode_title": "Uncovering the mysteries of the animal kingdom",
     "pub_date": "Fri, 20 Nov 2026 08:00:00 +0000",
@@ -1017,7 +1035,7 @@
     "description": "From the bugs in our backyards to prehistoric reptiles, animal biology and behavior are full of puzzles and conundrums. On this episode, we hear from experts solving the mysteries of the animal kingdom.Guests include paleontologist Dean Lomax, biochemical engineer Saad Bhamla, herpetologist Gowri Shankar and conservation biologist Patrícia Medic..."
   },
   {
-    "id": "ted-radio-hour-ep-7",
+    "id": "ted-radio-hour-ep-9",
     "show_name": "TED Radio Hour",
     "episode_title": "An epidemiologist's guide to good health advice",
     "pub_date": "Fri, 13 Nov 2026 08:00:00 +0000",
@@ -1026,7 +1044,7 @@
     "description": "Bad medical advice is everywhere, from TikTok to chatbots. Epidemiologist Jessica Malaty Rivera is fighting back. This hour, how she’s taking on the internet and helping us figure out who to trust.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.N..."
   },
   {
-    "id": "ted-radio-hour-ep-8",
+    "id": "ted-radio-hour-ep-10",
     "show_name": "TED Radio Hour",
     "episode_title": "Escaping the modern world and your noisy mind",
     "pub_date": "Fri, 06 Nov 2026 08:00:00 +0000",
@@ -1035,25 +1053,16 @@
     "description": "How do you find the courage to leave the world you know and make your way to a completely different reality? This episode, TED speakers share ideas about escape and renewal.Guests include author Pico Iyer, NXIVM whistleblower Sarah Edmondson, captain and navigator Lehua Kamalu and TV producer and screenwriter Shonda Rhimes.Original broadcast dat..."
   },
   {
-    "id": "ted-radio-hour-ep-9",
-    "show_name": "TED Radio Hour",
-    "episode_title": "Can curiosity save the wild?",
-    "pub_date": "Fri, 30 Oct 2026 07:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/6f98e092-7327-4f5a-8923-711abecd27a5/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=6f98e092-7327-4f5a-8923-711abecd27a5&feed=gGUt_fS1&t=podcast&e=nx-s1-6020932&p=510298&d=2979&size=47668706",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
-    "description": "How do we inspire people to care about wild animals without disrupting their lives? This hour, two surprising approaches to getting to know wildlife — and rethinking what it means to protect it.Guests include conservationist Maya Higa and computational linguist Jeffery Reed.Support public media with NPR+ and enjoy perks for over 25 podcasts like..."
-  },
-  {
-    "id": "ted-radio-hour-ep-10",
-    "show_name": "TED Radio Hour",
-    "episode_title": "How we experience time",
-    "pub_date": "Fri, 23 Oct 2026 07:00:00 +0000",
-    "stream_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/8849e173-e608-4e2e-9514-16275040d7b7/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=8849e173-e608-4e2e-9514-16275040d7b7&feed=gGUt_fS1&t=podcast&e=nx-s1-6010864&p=510298&d=2981&size=47698799",
-    "logo_url": "https://media.npr.org/assets/img/2022/09/23/ted-radio-hour_tile_npr-network-01_sq-3ca507bd2dfa5c26d7db5b41c2b981b24a8789fa.jpg?s=1400&c=66&f=jpg",
-    "description": "Why does one hour drag by, but a year can pass in a flash? And how does our relationship with time influence our behavior? This hour, TED speakers share ideas on making the most of the time we have. Guests include artist Katie Paterson, cognitive neuroscientist Irena Arslanova,  the late music director Robert Franz and the late psychologist Phil..."
-  },
-  {
     "id": "lex-fridman-podcast-ep-1",
+    "show_name": "Lex Fridman Podcast",
+    "episode_title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+    "pub_date": "Thu, 31 Dec 2026 23:31:18 +0000",
+    "stream_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3",
+    "logo_url": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+    "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep..."
+  },
+  {
+    "id": "lex-fridman-podcast-ep-2",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
     "pub_date": "Sun, 20 Dec 2026 22:41:25 +0000",
@@ -1062,7 +1071,7 @@
     "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com..."
   },
   {
-    "id": "lex-fridman-podcast-ep-2",
+    "id": "lex-fridman-podcast-ep-3",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
     "pub_date": "Tue, 01 Dec 2026 22:43:29 +0000",
@@ -1071,7 +1080,7 @@
     "description": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to ..."
   },
   {
-    "id": "lex-fridman-podcast-ep-3",
+    "id": "lex-fridman-podcast-ep-4",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
     "pub_date": "Thu, 19 Nov 2026 04:37:34 +0000",
@@ -1080,7 +1089,7 @@
     "description": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps keep at-risk youth out of prison.\nThank you for listening ❤ Check out ..."
   },
   {
-    "id": "lex-fridman-podcast-ep-4",
+    "id": "lex-fridman-podcast-ep-5",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
     "pub_date": "Tue, 10 Nov 2026 23:52:44 +0000",
@@ -1089,7 +1098,7 @@
     "description": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the Russian and Ukrainian militaries. He is a senior fellow at the Carne..."
   },
   {
-    "id": "lex-fridman-podcast-ep-5",
+    "id": "lex-fridman-podcast-ep-6",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#503 – AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
     "pub_date": "Mon, 26 Oct 2026 22:52:28 +0000",
@@ -1098,7 +1107,7 @@
     "description": "Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of other problems. Ankur Moitra is a mathematician at MIT (visiting th..."
   },
   {
-    "id": "lex-fridman-podcast-ep-6",
+    "id": "lex-fridman-podcast-ep-7",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#502 – Psychiatry, Insane Asylums, Mental Illness, ECT, Lobotomies, Freud & Jung",
     "pub_date": "Thu, 17 Sep 2026 00:40:49 +0000",
@@ -1107,7 +1116,7 @@
     "description": "Andrew Scull is a historian of psychiatry.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep502-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/andrew-scull-transcript\nCONTACT LEX:\nFeedback – give feedback to Lex: https://lexf..."
   },
   {
-    "id": "lex-fridman-podcast-ep-7",
+    "id": "lex-fridman-podcast-ep-8",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#501 – DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux",
     "pub_date": "Wed, 26 Aug 2026 21:47:04 +0000",
@@ -1116,7 +1125,7 @@
     "description": "DHH is the creator of Ruby on Rails, Omarchy Linux, CTO of 37signals, and a racecar driver.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep501-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/dhh-2-transcript\nCONTACT LEX:\nFee..."
   },
   {
-    "id": "lex-fridman-podcast-ep-8",
+    "id": "lex-fridman-podcast-ep-9",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#500 – Khabib Nurmagomedov: Dagestan, MMA, UFC, Islam, Conor, Fedor & Football",
     "pub_date": "Wed, 12 Aug 2026 13:11:45 +0000",
@@ -1125,22 +1134,13 @@
     "description": "Khabib Nurmagomedov is one of the greatest fighters of all time, who retired from the UFC undefeated with a perfect 29-0 record. We did this conversation entirely in Russian. It’s translated and dubbed into English. Both language audio tracks (and subtitles) are available on YouTube. Here, only the English audio is available. We worked hard to m..."
   },
   {
-    "id": "lex-fridman-podcast-ep-9",
+    "id": "lex-fridman-podcast-ep-10",
     "show_name": "Lex Fridman Podcast",
     "episode_title": "#499 – Gary Gallagher: American Civil War, Slavery, Lincoln, Grant & Lee",
     "pub_date": "Tue, 28 Jul 2026 20:06:06 +0000",
     "stream_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_gary_gallagher.mp3",
     "logo_url": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
     "description": "Gary Gallagher is a historian of the American Civil War.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep499-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/gary-gallagher-transcript\nCONTACT LEX:\nFeedback – give feedback to L..."
-  },
-  {
-    "id": "lex-fridman-podcast-ep-10",
-    "show_name": "Lex Fridman Podcast",
-    "episode_title": "#498 – Anthony Kaldellis: Roman Empire, Byzantine Empire, Rise & Fall of Empires",
-    "pub_date": "Tue, 30 Jun 2026 21:33:40 +0000",
-    "stream_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_anthony_kaldellis.mp3",
-    "logo_url": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
-    "description": "Anthony Kaldellis is a historian of the Roman Empire and author of “The New Roman Empire”, a comprehensive history of the Byzantine Empire (Eastern Roman Empire).\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep498-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, et..."
   },
   {
     "id": "the-tim-ferriss-show-ep-1",
@@ -1235,6 +1235,15 @@
   {
     "id": "the-daily--nyt--ep-1",
     "show_name": "The Daily",
+    "episode_title": "How a 1,000-Year-Old Tapestry Took London by Storm (Encore)",
+    "pub_date": "Thu, 31 Dec 2026 11:00:00 +0000",
+    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/20a4a5d2-3a2b-4aab-89ee-ea481e83f9bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=20a4a5d2-3a2b-4aab-89ee-ea481e83f9bd&feed=54nAGcIl",
+    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
+    "description": "This week, “The Daily” is revisiting some of our favorite Sunday episodes of the year.For the first time in centuries, the Bayeux Tapestry — a nearly 1,000-year-old piece of embroidery that depicts the invasion of England by William the Conqueror in 1066 — is on display in Britain.It was long said by art experts to be too fragile to move. But in..."
+  },
+  {
+    "id": "the-daily--nyt--ep-2",
+    "show_name": "The Daily",
     "episode_title": "Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)",
     "pub_date": "Wed, 30 Dec 2026 11:00:00 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/0afc5d8d-4af7-4a83-aa17-0825712da360/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=0afc5d8d-4af7-4a83-aa17-0825712da360&feed=54nAGcIl",
@@ -1242,7 +1251,7 @@
     "description": "This week, “The Daily” is revisiting some of our favorite Sunday episodes of the year.Jesse and Emily Cole created the Savannah Bananas with a simple mission in mind: to make baseball as entertaining as possible. They introduced some innovations to America’s pastime, including twerking umpires, stilt-walking pitchers and TikTok-ready choreograph..."
   },
   {
-    "id": "the-daily--nyt--ep-2",
+    "id": "the-daily--nyt--ep-3",
     "show_name": "The Daily",
     "episode_title": "The U.S. Attack on Cuba",
     "pub_date": "Tue, 29 Dec 2026 10:45:00 +0000",
@@ -1251,7 +1260,7 @@
     "description": "President Trump announced on Monday that American forces had launched a strike on Cuba. It was a dramatic escalation of Mr. Trump’s pressure campaign to bring down the Cuban government. The news was met with celebrations by Cubans in Miami and protests in Havana.Eric Schmitt, a national security correspondent for The New York Times, explains why..."
   },
   {
-    "id": "the-daily--nyt--ep-3",
+    "id": "the-daily--nyt--ep-4",
     "show_name": "The Daily",
     "episode_title": "The 30 Greatest Living American Songwriters (Encore)",
     "pub_date": "Mon, 28 Dec 2026 11:16:20 +0000",
@@ -1260,7 +1269,7 @@
     "description": "This week, “The Daily” is revisiting some of our favorite Sunday episodes of the year.A team at The New York Times Magazine set about tackling a nearly impossible task: creating a list of the greatest living American songwriters. But how to take the tens of thousands of songwriters working in this country and narrow them down to a digestible lis..."
   },
   {
-    "id": "the-daily--nyt--ep-4",
+    "id": "the-daily--nyt--ep-5",
     "show_name": "The Daily",
     "episode_title": "Play This Episode",
     "pub_date": "Sun, 27 Dec 2026 11:00:00 +0000",
@@ -1269,7 +1278,7 @@
     "description": "For the last Sunday of the year, we invited three Times games makers to join our host Rachel Abrams for an interactive episode filled with puzzles that you can play.Joining us today are Wyna Liu, the Connections editor, and Sam Ezersky, the Spelling Bee editor, from our Games team, along with Tracy Mumford, host of The Times’s daily podcast “The..."
   },
   {
-    "id": "the-daily--nyt--ep-5",
+    "id": "the-daily--nyt--ep-6",
     "show_name": "The Daily",
     "episode_title": "Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]",
     "pub_date": "Sat, 26 Dec 2026 11:00:00 +0000",
@@ -1278,7 +1287,7 @@
     "description": "As we wind down the year, we're sharing one of our favorites from 2026: David's conversation with Lena Dunham. This episode originally published on April 11, 2026. Since it aired, Dunham announced that her hit HBO series \"Girls\" would return for a five-episode run.Thoughts? Email us at theinterview@nytimes.comWatch our show on YouTube: youtube.c..."
   },
   {
-    "id": "the-daily--nyt--ep-6",
+    "id": "the-daily--nyt--ep-7",
     "show_name": "The Daily",
     "episode_title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
     "pub_date": "Thu, 24 Dec 2026 10:45:00 +0000",
@@ -1287,7 +1296,7 @@
     "description": "Over a year ago, a company called Colossal Biosciences claimed that it had achieved a first: genetically engineering the dire wolf — or at least something close to the prehistoric wolves that roamed the Earth about 13,000 years ago. It was a landmark moment in de-extinction, the effort to revive extinct species.Now, a New York Times investigatio..."
   },
   {
-    "id": "the-daily--nyt--ep-7",
+    "id": "the-daily--nyt--ep-8",
     "show_name": "The Daily",
     "episode_title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
     "pub_date": "Wed, 23 Dec 2026 10:45:00 +0000",
@@ -1296,7 +1305,7 @@
     "description": "When Democrats take back Congress next month and begin to investigate what they see as President Trump’s abuse of power over the past two years, one obvious target will be his relentless pursuit of revenge against institutions he disliked and the extraordinary deals many of them made to escape his wrath.Among the most momentous and influential o..."
   },
   {
-    "id": "the-daily--nyt--ep-8",
+    "id": "the-daily--nyt--ep-9",
     "show_name": "The Daily",
     "episode_title": "A Beloved College Is Closing. It Won’t Be the Last.",
     "pub_date": "Tue, 22 Dec 2026 10:51:50 +0000",
@@ -1305,21 +1314,12 @@
     "description": "In what has been described as an epidemic, dozens of colleges — from Massachusetts to Ohio to California — have shut down over the past two decades, and dozens more are at risk.Their closures have become a flashpoint in a heated debate over the value of higher education in America, and what that education should look like.Jessica Cheung, a senio..."
   },
   {
-    "id": "the-daily--nyt--ep-9",
+    "id": "the-daily--nyt--ep-10",
     "show_name": "The Daily",
     "episode_title": "The Web of Influence Revealed in the Epstein Files",
     "pub_date": "Mon, 21 Dec 2026 10:45:00 +0000",
     "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e&feed=54nAGcIl",
     "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
     "description": "Warning: This episode contains mentions of suicide.Last week, President Trump vetoed a bill intended to force the release of more information from the Epstein files. Both chambers of Congress defied the president, overrode his veto and turned the bill into law. This has again put a spotlight on what’s in the documents related to the sex offender..."
-  },
-  {
-    "id": "the-daily--nyt--ep-10",
-    "show_name": "The Daily",
-    "episode_title": "This List Will Make Your Life Better in 2027",
-    "pub_date": "Sun, 20 Dec 2026 11:00:00 +0000",
-    "stream_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=54nAGcIl",
-    "logo_url": "https://image.simplecastcdn.com/images/7f2f4c05-9c2f-4deb-82b7-b538062bc22d/73549bf1-94b3-40ff-8aeb-b4054848ec1b/3000x3000/the-daily-album-art-original.jpg?aid=rss_feed",
-    "description": "This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List, a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good.Kirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.”On today’s episode of “The S..."
   }
 ]
