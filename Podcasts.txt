@@ -571,6 +571,12 @@ Logo URL: https://static.libsyn.com/p/assets/b/6/9/3/b69392cf5ebfef30/CS_DC_iTun
 SHOW: Planet Money
 ========================================================================
 ----------------------------------------
+Episode Title: AI is killing the web. What’s coming next?
+Published Date: Fri, 01 Jan 2027 22:00:00 +0000
+Description: The web as we know it is facing an existential threat. We talk to three businesses on the frontlines: Reddit, Shopify, and our very own NPR.A lot of people aren’t clicking through to websites anymore. They just read the AI summaries. That’s killing the business models for many companies. On top of that, companies are trying to figure out how to ...
+Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/16280609-9661-4b29-8092-463fb2fb89d9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=16280609-9661-4b29-8092-463fb2fb89d9&feed=hvWWWzRv&t=podcast&e=nx-s1-6082857&p=510289&d=1594&size=25510623
+Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
+----------------------------------------
 Episode Title: The Rest of the Story, 2026
 Published Date: Wed, 30 Dec 2026 08:01:00 +0000
 Description: Here’s the link to donateOut with the old, in with the new, right? Drop bad habits, make resolutions? Well, the thing about news stories is that they’re a little harder to leave behind. They don’t end when the credits roll. They keep going. That's why, at the end of each year, we check in with our stories from the previous year and beyond.We cal...
@@ -623,12 +629,6 @@ Episode Title: Remembering Warren Buffett’s big bet
 Published Date: Wed, 02 Dec 2026 08:00:00 +0000
 Description: Warren Buffett has died. And at Planet Money, we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most b...
 Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079
-Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
-----------------------------------------
-Episode Title: The economics of podcasting and NPR+
-Published Date: Fri, 27 Nov 2026 22:00:00 +0000
-Description: NPR launched NPR+ to give podcast listeners (a.k.a. you) a way to support public media. But how does the NPR+ business model actually work?On today’s show, we look under the hood of our subscriptions business: unpacking where the money goes, what it means to us at Planet Money, and how our little corner of the podcast economy works. We’ll also e...
-Audio Stream URL: https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/0e664c82-59be-42a0-a5df-6a001ae5216e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=0e664c82-59be-42a0-a5df-6a001ae5216e&feed=hvWWWzRv&t=podcast&e=nx-s1-6053171&p=510289&d=1451&size=23220602
 Logo URL: https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg
 
 ========================================================================
